@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>US Housing vs. Equities Observatory · 美国房地产与股市跨资产研究平台</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-mark">RE·EQ</div>
+        <div>
+          <div class="brand-title" id="brand-title">美国房地产与股市跨资产观测站 · US Housing vs. Equities Observatory</div>
+          <div class="brand-sub" id="brand-sub">Goldman Sachs GIR Framework · 24 项跨资产指标 · 5 大定量模型 · 2027–2029 轮动推演</div>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <span class="pill-badge">
+          <span class="live-dot"></span>
+          <span id="live-status-text" class="mono">Vintage 2026-12 · Loading…</span>
+        </span>
+        <button class="btn" id="lang-toggle" type="button">EN / 中文</button>
+        <a class="btn btn-gold" href="./keynote-zh.html" target="_blank" rel="noopener" id="nav-keynote-btn">打开 30 页演讲稿 →</a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="tabs" id="main-tabs">
+    <button class="tab-btn active" data-tab="overview" id="tab-lbl-overview">总览与百年剪刀差</button>
+    <button class="tab-btn" data-tab="indicators" id="tab-lbl-indicators">24 项跨资产指标库</button>
+    <button class="tab-btn" data-tab="research" id="tab-lbl-research">历史实证与六大机制</button>
+    <button class="tab-btn" data-tab="lab" id="tab-lbl-lab">解冻模拟器与轮动剧本</button>
+    <button class="tab-btn" data-tab="hub" id="tab-lbl-hub">Keynote · 研报 · 数据审计</button>
+  </nav>
+
+  <main class="container">
+    <!-- TAB 1: OVERVIEW -->
+    <section class="tab-panel active" id="panel-overview">
+      <div class="hero">
+        <div>
+          <div class="eyebrow" id="hero-eyebrow">CROSS-ASSET HOUSING &amp; EQUITY REGIME MONITOR</div>
+          <h1 id="hero-title">22.04× 百年剪刀差下的冰与火：美股 AI 炽热与房市 16 个月隐性出清</h1>
+          <p id="hero-desc">
+            本平台对标《US Macro Observatory》，每月通过 GitHub Actions 自动抓取 St. Louis Fed (FRED) 权益、房价、利率、成交与开工数据，结合 FHFA 按揭分布与美联储 Z.1 资产负债表追踪 2027–2029 跨资产轮动临界点。
+          </p>
+        </div>
+        <div class="hero-metrics" id="hero-metrics"></div>
+      </div>
+
+      <div class="section-head">
+        <div>
+          <h2 id="sec-ratio-title">50 年相对估值长周期：S&amp;P 500 / Case-Shiller HPI 比值 (1975–2026)</h2>
+          <span id="sec-ratio-sub">1987 (3.7×) → 2000 科网峰值 (15.0×) → 2006 地产峰值 (7.0×) → 2026年12月 (22.04×)</span>
+        </div>
+      </div>
+      <div class="chart-box" id="ratio-history-chart" style="min-height:260px;"></div>
+
+      <div class="section-head">
+        <div>
+          <h2 id="sec-surprises-title">Top 5 核心偏离指标与跨资产归因 (|Surprise Z-Score|)</h2>
+          <span id="sec-surprises-sub">点击任意卡片弹出 5 年趋势图、公式及双语归因解释</span>
+        </div>
+      </div>
+      <div class="grid-5" id="top-surprises-grid"></div>
+
+      <div class="section-head">
+        <div>
+          <h2 id="sec-kpis-title">10 大跨资产核心仪表盘与历史走势脉搏</h2>
+          <span id="sec-kpis-sub">覆盖标普500、名义/实际房价、二手房销量、7.21%房贷、&lt;5%锁息、Z.1净资产与公募REITs</span>
+        </div>
+      </div>
+      <div class="grid-5" id="kpi-sparkline-grid"></div>
+    </section>
+
+    <!-- TAB 2: ALL 24 INDICATORS -->
+    <section class="tab-panel" id="panel-indicators">
+      <div class="toolbar">
+        <div class="filter-pills" id="pillar-filters"></div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
+          <input type="text" class="search-input" id="indicator-search" placeholder="搜索指标 / Series ID / 来源机构…" />
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr id="indicators-thead"></tr></thead>
+          <tbody id="indicators-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- TAB 3: RESEARCH SYNTHESIS -->
+    <section class="tab-panel" id="panel-research">
+      <div class="section-head" style="margin-top:0;">
+        <div>
+          <h2 id="sec-cycles-title">一、1973–2026 六大历史周期全景对照：共振、跷跷板还是双杀？</h2>
+          <span id="sec-cycles-sub">常规周期股市领先房价 2–4 个季度；仅信贷抵押品危机 (2008) 才会反转因果</span>
+        </div>
+      </div>
+      <div class="table-wrap" style="margin-bottom:24px;">
+        <table>
+          <thead>
+            <tr>
+              <th>历史时期</th>
+              <th>核心宏观催化</th>
+              <th>标普 500 表现</th>
+              <th>全美房价 (名义 / 实际)</th>
+              <th>利率环境</th>
+              <th>跨资产核心赢家</th>
+            </tr>
+          </thead>
+          <tbody id="cycles-tbody"></tbody>
+        </table>
+      </div>
+
+      <div class="section-head">
+        <div>
+          <h2 id="sec-mech-title">二、为什么本轮“加息不跌房价、股市照创新高”？六大底层传导齿轮</h2>
+          <span id="sec-mech-sub">贴现率久期非对称 · 金手铐锁定 · 双向财富效应 · 净值垫与SOMA缩久期 · 重置成本 · 区域业态裂变</span>
+        </div>
+      </div>
+      <div class="grid-3" id="mechanisms-grid" style="margin-bottom:24px;"></div>
+
+      <div class="section-head">
+        <div>
+          <h2 id="sec-forensic-title">三、三时代法医级对比：2000 科网顶 vs 2008 次贷危机 vs 2026年12月</h2>
+          <span id="sec-forensic-sub">2026 在估值极端度上类似 2000 年，但受核心 PCE &gt;3% 与 6.2% 财政赤字约束，更倾向渐进收敛</span>
+        </div>
+      </div>
+      <div class="table-wrap" style="margin-bottom:24px;">
+        <table>
+          <thead>
+            <tr>
+              <th>结构性解剖维度</th>
+              <th>2000年 科网泡沫顶峰</th>
+              <th>2008年 次贷危机前夕</th>
+              <th>2026年12月 (当前坐标)</th>
+            </tr>
+          </thead>
+          <tbody id="forensic-tbody"></tbody>
+        </table>
+      </div>
+
+      <div class="section-head">
+        <div>
+          <h2 id="sec-seq-title">四、公募到私募的三步可执行配置顺序 (Public-to-Private Cascade)</h2>
+          <span id="sec-seq-sub">地产内部存在 6–18 个月价格发现梯队，配置绝非一步到位买实体房</span>
+        </div>
+      </div>
+      <div class="stage-grid" id="sequence-grid"></div>
+    </section>
+
+    <!-- TAB 4: INTERACTIVE LAB & ROTATION PLAYBOOK -->
+    <section class="tab-panel" id="panel-lab">
+      <div class="grid-2" style="margin-bottom:24px;">
+        <div class="card">
+          <div class="eyebrow">SIMULATOR 1 · MORTGAGE UNFREEZE LAB</div>
+          <h2 style="font-size:18px;margin-bottom:6px;" id="lbl-sim-title">按揭“解冻临界点”与 12M 股房预期回报模拟器</h2>
+          <p style="font-size:12.5px;color:var(--text-secondary);margin-bottom:10px;" id="lbl-sim-desc">
+            调节 10Y 美债、MBS 利差、工资增速与标普远期市盈率，实时测算 30Y 房贷是否跌破 6.25% 关键开关及二手房销量弹性。
+          </p>
+          <div class="preset-bar" id="sim-presets"></div>
+          <div class="slider-group">
+            <div class="slider-label"><span id="sl-ust-lbl">10年期美债收益率 (10Y UST)</span><span class="mono" id="sl-ust-val">5.06%</span></div>
+            <input type="range" id="sl-ust" min="3.20" max="5.80" step="0.05" value="5.06" />
+          </div>
+          <div class="slider-group">
+            <div class="slider-label"><span id="sl-spr-lbl">30Y房贷–10Y美债利差 (MBS Spread)</span><span class="mono" id="sl-spr-val">215bp</span></div>
+            <input type="range" id="sl-spr" min="150" max="280" step="5" value="215" />
+          </div>
+          <div class="slider-group">
+            <div class="slider-label"><span id="sl-inc-lbl">家庭名义工资同比增速 (Wage YoY)</span><span class="mono" id="sl-inc-val">3.8%</span></div>
+            <input type="range" id="sl-inc" min="1.5" max="6.0" step="0.1" value="3.8" />
+          </div>
+          <div class="slider-group">
+            <div class="slider-label"><span id="sl-pe-lbl">标普 500 远期市盈率 (SPX Fwd P/E)</span><span class="mono" id="sl-pe-val">22.5×</span></div>
+            <input type="range" id="sl-pe" min="15.0" max="25.0" step="0.5" value="22.5" />
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="eyebrow">LIVE SIMULATION OUTPUT</div>
+          <div class="sim-kpis-4" id="sim-kpis"></div>
+          <div class="chart-box" id="sim-bar-chart" style="min-height:215px;margin:10px 0;"></div>
+          <div class="formula-box" id="sim-readout" style="color:var(--text-primary);font-size:12.5px;"></div>
+        </div>
+      </div>
+
+      <div class="section-head">
+        <div>
+          <h2 id="sec-scenarios-title">2027–2029 四大轮动情景树 · E[2029E 比值] 收敛至 20.22×</h2>
+          <span id="sec-scenarios-sub">由管线依据实时比值与 30Y 房贷动态重算权重，78% 概率权重指向均值回归</span>
+        </div>
+      </div>
+      <div class="grid-2" id="scenarios-grid" style="margin-bottom:24px;"></div>
+
+      <div class="section-head">
+        <div>
+          <h2 id="sec-hm-title">七大股房细分资产全情景压力测试热力图</h2>
+          <span id="sec-hm-sub">AI 数据中心 REITs 与核心 REITs / 机构 MBS 在跨情景下具备最佳风险收益比</span>
+        </div>
+      </div>
+      <div class="table-wrap" style="margin-bottom:24px;">
+        <table>
+          <thead>
+            <tr>
+              <th>股房细分资产</th>
+              <th style="text-align:center;">温和收敛 (45%)</th>
+              <th style="text-align:center;">AI 续牛 (22%)</th>
+              <th style="text-align:center;">AI 断档交棒 (18%)</th>
+              <th style="text-align:center;">能源滞胀 (15%)</th>
+              <th>当前战术评级</th>
+            </tr>
+          </thead>
+          <tbody id="heatmap-tbody"></tbody>
+        </table>
+      </div>
+
+      <div class="section-head">
+        <div>
+          <h2 id="sec-signposts-title">五大可证伪轮动触发路标 &amp; 定量预测模型白皮书</h2>
+          <span id="sec-signposts-sub">事前锁定反转条件，拒绝主观情绪化猜顶底</span>
+        </div>
+      </div>
+      <div class="grid-2" style="margin-bottom:20px;" id="signposts-grid"></div>
+      <div class="grid-3" id="models-grid"></div>
+    </section>
+
+    <!-- TAB 5: KEYNOTE, DOWNLOADS & VINTAGE AUDIT -->
+    <section class="tab-panel" id="panel-hub">
+      <div class="grid-3" style="margin-bottom:24px;">
+        <div class="card">
+          <div class="eyebrow">30-SLIDE INTERACTIVE KEYNOTE</div>
+          <h2 style="font-size:19px;margin-bottom:8px;">《周期与共振》30页网页演讲版 (中文 + 双语提词)</h2>
+          <p style="font-size:13px;color:var(--text-secondary);margin-bottom:16px;">
+            1920×1080 高盛 GIR 暗黑风格 SVG 交互引擎，含全部 14 张动态图表、2 套交互模拟器及双语演讲提词器（按 N / P 开启）。
+          </p>
+          <a class="btn btn-gold" href="./keynote-zh.html" target="_blank" rel="noopener">在线全屏演示 30 页 Keynote →</a>
+        </div>
+
+        <div class="card">
+          <div class="eyebrow">NATIVE POWERPOINT &amp; MONOGRAPH</div>
+          <h2 style="font-size:19px;margin-bottom:8px;">原生 PowerPoint (.pptx) 与深度研究专论下载</h2>
+          <p style="font-size:13px;color:var(--text-secondary);margin-bottom:16px;">
+            含 31 张 300-DPI 中文高清图表的 30 页原生 PPTX 文件（附全页演讲备注），以及完整 Markdown 机构研究专论。
+          </p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <a class="btn btn-gold" href="./downloads/US_Housing_vs_Equities_Keynote_ZH.pptx" download>下载 PPTX (2.9MB)</a>
+            <a class="btn" href="./downloads/US_Housing_vs_Equities_Research_Report.md" download>下载研究报告 (.md)</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="eyebrow">SISTER MACRO PLATFORM</div>
+          <h2 style="font-size:19px;margin-bottom:8px;">联动平台：US Macro Observatory (美国宏观月度看板)</h2>
+          <p style="font-size:13px;color:var(--text-secondary);margin-bottom:16px;">
+            作为本项目上层宏观基准底座：追踪 33 项 GDP/PCE/非农/泰勒规则/债务雪球指标及 36 页宏观演讲套件。
+          </p>
+          <a class="btn" href="https://aifinanceplus.github.io/us-macro-observatory/" target="_blank" rel="noopener">前往 US Macro Observatory →</a>
+        </div>
+      </div>
+
+      <div class="section-head">
+        <div>
+          <h2 id="sec-vintages-title">月度预期 vs 实际快照审计 (Monthly Vintage Audit Log)</h2>
+          <span id="sec-vintages-sub">GitHub Actions 每月 15 日自动归档 `data/vintages/YYYY-MM.json`</span>
+        </div>
+      </div>
+      <div class="toolbar">
+        <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+          <label for="vintage-select" style="font-size:13px;font-weight:600;">选择月度快照 (Vintage):</label>
+          <select class="select-input mono" id="vintage-select"></select>
+          <span class="pill-badge mono" id="vintage-meta-badge"></span>
+        </div>
+      </div>
+      <div class="grid-5" id="vintage-summary-cards" style="margin-bottom:16px;"></div>
+      <div class="table-wrap" style="margin-bottom:22px;">
+        <table>
+          <thead><tr id="vintage-thead"></tr></thead>
+          <tbody id="vintage-tbody"></tbody>
+        </table>
+      </div>
+
+      <div class="card">
+        <div class="eyebrow">GITHUB ACTIONS MONTHLY AUTOMATION</div>
+        <h3 style="font-size:16px;margin-bottom:8px;">每月自动更新流水线架构说明</h3>
+        <p style="font-size:13px;color:var(--text-secondary);margin-bottom:8px;">
+          仓库内 <code>.github/workflows/monthly-update.yml</code> 每月 15 日 15:00 UTC 自动运行零外部依赖 Python 脚本 <code>pipeline/update_housing_equities.py</code>，拉取 FRED <code>SP500</code> / <code>CSUSHPINSA</code> / <code>CPIAUCSL</code> / <code>DGS10</code> / <code>MORTGAGE30US</code> / <code>EXHOSLUSM495S</code> / <code>PERMIT1</code> 序列并自动重算衍生比值与情景权重。
+        </p>
+        <div class="formula-box mono">
+          Cron: 0 15 15 * * (Monthly 15th 15:00 UTC) + workflow_dispatch (Manual 1-Click Trigger)<br />
+          Live Data: ./data/latest.json · ./data/history.json · ./data/vintages/index.json
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <div>US Housing vs. Equities Observatory · Institutional Cross-Asset Research &amp; Rotation Playbook</div>
+    <div class="mono">Data: FRED, S&amp;P DJI, NAR, FHFA, Federal Reserve Z.1, BEA, BLS, NAREIT, Green Street</div>
+  </footer>
+
+  <!-- INDICATOR DEEP-DIVE MODAL -->
+  <div class="modal-backdrop" id="indicator-modal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true">
+      <div class="modal-header">
+        <div>
+          <div class="eyebrow" id="modal-eyebrow">INDICATOR DEEP DIVE</div>
+          <h2 id="modal-title" style="font-size:21px;"></h2>
+          <div id="modal-subtitle" style="font-size:12.5px;color:var(--text-secondary);margin-top:4px;"></div>
+        </div>
+        <button class="modal-close" id="modal-close" type="button" aria-label="Close">×</button>
+      </div>
+      <div class="modal-grid" id="modal-stats"></div>
+      <div class="chart-box" id="modal-chart"></div>
+      <div style="margin-bottom:14px;">
+        <div class="eyebrow" id="modal-reason-lbl">预期差归因解释 (FORECAST VS. ACTUAL ATTRIBUTION)</div>
+        <p id="modal-reason" style="font-size:14px;color:var(--text-primary);margin-top:4px;"></p>
+      </div>
+      <div style="margin-bottom:14px;">
+        <div class="eyebrow" id="modal-model-lbl">量化预测方法论 (FORECAST METHODOLOGY)</div>
+        <div id="modal-model-box" style="font-size:13px;color:var(--text-secondary);margin-top:4px;"></div>
+      </div>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;padding-top:10px;border-top:1px solid var(--border-subtle);">
+        <span class="mono" style="font-size:12px;color:var(--text-muted);" id="modal-source-mode"></span>
+        <a class="btn" id="modal-source-link" href="#" target="_blank" rel="noopener">查看官方数据源 →</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
