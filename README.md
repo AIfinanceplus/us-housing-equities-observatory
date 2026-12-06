@@ -30,3 +30,23 @@
 ```bash
 python3 pipeline/update_housing_equities.py
 ```
+
+## 仓库目录结构 (Repository Layout)
+
+```text
+us-housing-equities-observatory/
+├── index.html & styles.css & app.js       # 5 大板块交互式跨资产观测站网页端
+├── keynote-zh.html                        # 30 页单文件离线交互式 Keynote (含双模拟器与中英提词)
+├── downloads/
+│   ├── US_Housing_vs_Equities_Keynote_ZH.pptx   # 30 页原生 PowerPoint 演示文稿
+│   └── US_Housing_vs_Equities_Research_Report.md # 完整机构跨资产研究专论
+├── source_deck/
+│   ├── index.html & deck.css & deck.js    # 30 页 Keynote 模块化源码
+│   └── pptx_builder/
+│       ├── charts_zh.py                   # 300-DPI 高清中文 Matplotlib 图表生成器
+│       ├── build_deck_zh.py               # python-pptx 原生文稿构建器
+│       └── assets_zh/                     # 31 张高分辨率暗黑主题图表与背景资产
+├── pipeline/                              # 24 项指标配置、基准校准与零依赖 FRED 抓取管线
+├── data/                                  # latest.json, history.json 与月度 vintages 快照
+└── .github/workflows/monthly-update.yml   # GitHub Actions 每月自动更新工作流
+```

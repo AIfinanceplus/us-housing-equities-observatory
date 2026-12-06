@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>周期与共振 — 美国房地产与股市的跨资产动力学与 2027–2029 轮动剧本</title>
+<link rel="stylesheet" href="deck.css">
+</head>
+<body>
+<canvas id="bg"></canvas>
+<div id="progress"></div>
+<div id="topbar"></div>
+<div id="laser"></div>
+<div id="stage">
+
+<!-- ============ 01 · TITLE ============ -->
+<section class="slide title-slide" data-t="zoom" data-section="开篇" data-title="周期与共振">
+  <div class="title-chart" data-chart="hero"></div>
+  <div class="rv kicker-pill"><span class="dot"></span>跨资产策略研究 · 机构深度路演 · 2026年12月5日</div>
+  <h1 class="rv mega"><span class="grad">周期</span> <span class="amp">与</span> <span class="grad2">共振</span></h1>
+  <p class="rv lead">美国房地产价格与股市价格的涨跌关系、六大底层传导逻辑，以及 2027–2029 跨资产轮动与收敛剧本。</p>
+  <div class="rv meta">
+    <span>◆ 标普500 / Case-Shiller 达 22.04× 历史极值</span>
+    <span>◆ 实证 1973–2026</span>
+    <span>◆ 双交互模型 + 30页路演</span>
+    <span>◆ 按 <b>N</b> / <b>P</b> 打开中英双语提词器</span>
+  </div>
+  <div class="ticker"><div class="ticker-track" id="ticker"></div></div>
+  <aside class="notes">[00:00-02:00] Welcome everyone. Today we examine the 50-year co-movement, lead-lag structure, and divergence between US housing and equities—and map the 2027-2029 cross-asset rotation playbook from our December 2026 macro baseline.</aside>
+  <aside class="notes-zh">[00:00-02:00] 各位投资人好。在上一场《2021–2026美国宏观复盘》中，我们确立了“供给冲击+财政主导”的新范式：Q3实际GDP高达4.3%、标普500站上7,401点，而30年期房贷利率高达7.21%，美国二手房成交量跌至2010年以来的冰点。今天我们深入一个每位资产配置者都绕不开的核心命题：美国房地产与股市究竟是什么关系？为什么2022–2026年“加息却不跌房价、股市连创新高”似乎打破了常识？以及未来两到三年，资金和估值将如何在这两大核心资产池之间完成轮动？</aside>
+</section>
+
+<!-- ============ 02 · AGENDA ============ -->
+<section class="slide" data-t="up" data-section="开篇" data-title="投研全景架构">
+  <div class="rv kicker">研究议程与分析框架 <span class="tag-r">50 分钟 · 30 页</span></div>
+  <h2 class="rv">投研全景脉络：<em>历史实证 → 底层机制 → 周期诊断 → 轮动剧本</em></h2>
+  <div class="agenda">
+    <div class="ag rv" data-jump="2"><div class="n">00</div><div><div class="t">核心判断、实时股房看板与定价方程</div><div class="d">五大结构性投研结论、2026年12月实时跨资产温度与用户成本/估值剪刀差方程</div></div><div class="m">07 分钟 · 01–05</div></div>
+    <div class="ag rv" data-jump="5"><div class="n">I</div><div><div class="t">五十年长周期实证：共振、领先与杠杆真相</div><div class="d">22.04×百年剪刀差 · 2–4季领先滞后 · 四大范式相关性 · 1973–2026六大周期 · REITs→建筑商→实体传导链</div></div><div class="m">15 分钟 · 06–12</div></div>
+    <div class="ag rv" data-jump="12"><div class="n">II</div><div><div class="t">六大底层传导逻辑：为何本轮规律“失效”？</div><div class="d">贴现率现金流久期非对称 · 30年固定房贷金手铐 · $74T股票vs$49.8T房产财富效应 · 信贷垫与MBS缩久期 · 区域业态分化</div></div><div class="m">14 分钟 · 13–19</div></div>
+    <div class="ag rv" data-jump="19"><div class="n">III</div><div><div class="t">周期诊断：16个月隐性出清与“解冻临界点”模拟</div><div class="d">实际房价-1.6%阴跌真相 · 三资产温差仪 · 交互式按揭解冻模拟器 · 2000 vs 2008 vs 2026三时代法医对比</div></div><div class="m">07 分钟 · 20–24</div></div>
+    <div class="ag rv" data-jump="24"><div class="n">IV</div><div><div class="t">2027–2029 轮动推演、压力测试与配置顺序</div><div class="d">交互式四大轮动情景树 · 非对称扇形收敛图 · 七大资产热力图 · 可证伪路标 · 公募到私募三步配置序列</div></div><div class="m">07 分钟 · 25–30</div></div>
+  </div>
+  <aside class="notes">[02:00-03:00] Walk through the four-stage institutional research structure from 50-year empirics to 2027-2029 public-to-private rotation sequencing.</aside>
+  <aside class="notes-zh">[02:00-03:00] 本次研究严格遵循机构跨资产投研的四段式闭环：首先用50年实证回答“谁领先谁、同涨还是跷跷板”；其次拆解决定股房关系的六大微观传导齿轮；第三定位2026年12月所处的精确周期坐标，并用交互式模型测算“解冻临界点”；最后给出2027–2029四大概率轮动路径及“先公募REITs、后建筑商、再实体”的可执行配置顺序。</aside>
+</section>
+
+<!-- ============ 03 · EXEC SUMMARY ============ -->
+<section class="slide" data-t="flip" data-section="开篇" data-title="五大结构性判断">
+  <div class="rv kicker">核心摘要 <span class="tag-r">五大跨资产结构性结论</span></div>
+  <h2 class="rv">统领全篇的<em>五大跨资产结构性判断</em></h2>
+  <div class="calls">
+    <div class="card call rv s"><div class="num">01</div><h4>股市领先 2–4 季，信贷危机例外</h4><p>常态下股市是流动性与财富效应的先行指标，领先房价拐点6–12个月；唯有杠杆破产（如2008）才会引发房市反向引爆股市。</p><div class="kpi cy">2–4 Qtrs<small>常规周期股市领先实体房价时滞</small></div></div>
+    <div class="card call rv s"><div class="num">02</div><h4>股房比值飙至 22.04× 历史极值</h4><p>标普500 (7,401) 相对 Case-Shiller (335.75) 达 22.04 倍，远超 2000 年科网峰值 (15.0×) 与 2006 地产峰值 (7.0×)。</p><div class="kpi gd">22.04×<small>S&amp;P 500 / Case-Shiller 现代新高</small></div></div>
+    <div class="card call rv s"><div class="num">03</div><h4>名义抗跌、实际已阴跌 16 个月</h4><p>9月名义房价同比仅 +2.1%，扣除 3.7% CPI 后实际房价同比 −1.6%，已连续 16 个月负增长，靠时间而非暴跌消化估值。</p><div class="kpi dn">−1.6%<small>实际房价同比 · 连续16个月实际收缩</small></div></div>
+    <div class="card call rv s"><div class="num">04</div><h4>65.6% 锁死低息 + 71.9% 净值垫</h4><p>三分之二存量房贷利率低于5%（49.1%低于4%），加之 $35.8T 房屋净值（LTV仅28.1%），彻底封堵了 2008 式抛售。</p><div class="kpi or">65.6% &lt;5%<small>存量按揭锁定低息 · LTV仅28.1%</small></div></div>
+    <div class="card call rv s"><div class="num">05</div><h4>轮动传导：公募 → 建筑商 → 实体</h4><p>2027–2029 高概率走向“温和收敛”（45%）。配置绝非一步到位买实体房，而是按 REITs → 住宅建筑商 → 实体地产三步走。</p><div class="kpi up">3-Stage<small>VNQ已先行修复 · 建筑商与实体等待利率破6.25%</small></div></div>
+  </div>
+  <aside class="notes">[03:00-05:00] Present the five high-conviction structural conclusions linking the 22.04x ratio, 16 months of stealth real-term correction, 65.6% mortgage lock-in, and the three-stage rotation sequence.</aside>
+  <aside class="notes-zh">[03:00-05:00] 一页看懂全场核心结论：（1）常规周期“股领房随”，领先2–4个季度，只有次贷式信贷违约才会逆转因果；（2）当前标普500与Case-Shiller比值高达22.04倍，创现代金融史极值；（3）表面上看房价没跌，但扣掉通胀，美国实际房价已连续16个月阴跌（-1.6%），正在用时间换空间；（4）65.6%的存量房贷利率低于5%，叠加71.9%的净值安全垫，决定了本轮不会有系统性断供潮；（5）2027–2029的轮动顺序非常清晰：公募REITs最先反应（2026年已启动），其次是建筑商（XHB），最后才是实体住宅成交与价格回暖。</aside>
+</section>
+
+<!-- ============ 04 · DASHBOARD ============ -->
+<section class="slide" data-t="zoom" data-section="开篇" data-title="实时股房跨资产看板">
+  <div class="rv kicker">实时股房跨资产盘面 <span class="tag-r">截至 2026年12月5日</span></div>
+  <h2 class="rv">当下跨资产温差：<em>7,401 点炽热美股 vs 3.75M 冰点二手房成交</em></h2>
+  <div class="dash">
+    <div class="card kpi-card rv s"><span class="badge b-hot">极值</span><div class="lab">标普 500 指数</div><div class="val up"><span data-count="7401" data-dec="0" data-sep="1">0</span></div><div class="ctx">12月2日收盘；AI资本开支 $230B/季支撑</div><div class="spark" data-spark="spx"></div></div>
+    <div class="card kpi-card rv s"><span class="badge b-warn">滞胀平</span><div class="lab">Case-Shiller 指数</div><div class="val"><span data-count="335.8" data-dec="1">0</span></div><div class="ctx">9月名义 +2.1% 同比；实际 −1.6% (连跌16月)</div><div class="spark" data-spark="hpi"></div></div>
+    <div class="card kpi-card rv s"><span class="badge b-hot">历史新高</span><div class="lab">S&amp;P / 房价比值</div><div class="val gd"><span data-count="22.04" data-dec="2">0</span><small>×</small></div><div class="ctx">远超2000峰值(15.0×)与2006峰值(7.0×)</div><div class="spark" data-spark="ratio"></div></div>
+    <div class="card kpi-card rv s"><span class="badge b-ice">16年新低</span><div class="lab">二手房年化销量</div><div class="val cy"><span data-count="3.75" data-dec="2">0</span><small>M</small></div><div class="ctx">10月环比 −5.5% (2010年8月来最慢)；库存5.1月</div><div class="spark" data-spark="sales"></div></div>
+    <div class="card kpi-card rv s"><span class="badge b-hot">紧绷</span><div class="lab">30年期房贷利率</div><div class="val dn"><span data-count="7.21" data-dec="2">0</span><small>%</small></div><div class="ctx">10月均7.33%；较存量4.0%均值高 +321bp</div><div class="spark" data-spark="mtg"></div></div>
+    <div class="card kpi-card rv s"><span class="badge b-hot">贴现锚</span><div class="lab">10年期美债收益率</div><div class="val"><span data-count="5.06" data-dec="2">0</span><small>%</small></div><div class="ctx">12月1日破5%；MBS利差仍达 ~215–227bp</div><div class="spark" data-spark="ten"></div></div>
+    <div class="card kpi-card rv s"><span class="badge b-warn">负担冰点</span><div class="lab">NAR 购房负担指数</div><div class="val"><span data-count="105.2" data-dec="1">0</span></div><div class="ctx">中位房价 $416.7k (~4.7×收入)；租买缺口$14k+/年</div><div class="spark" data-spark="aff"></div></div>
+    <div class="card kpi-card rv s"><span class="badge b-ok">厚垫</span><div class="lab">美国家庭房屋净值</div><div class="val up">$<span data-count="35.8" data-dec="1">0</span><small>T</small></div><div class="ctx">房产总值 $49.8T − 房贷 $14.0T (LTV 仅 28.1%)</div><div class="spark" data-spark="heq"></div></div>
+    <div class="card kpi-card rv s"><span class="badge b-hot">股强房弱</span><div class="lab">家庭持有股票市值</div><div class="val cy">$<span data-count="74.0" data-dec="1">0</span><small>T</small></div><div class="ctx">股票 / 自住房产比值达 1.49× 创历史新高</div><div class="spark" data-spark="eqw"></div></div>
+    <div class="card kpi-card rv s"><span class="badge b-ok">先行修复</span><div class="lab">REITs vs 建筑商</div><div class="val gd">分化<small>2026</small></div><div class="ctx">VNQ双位数回报(算力中心领涨) vs XHB震荡滞涨</div><div class="spark" data-spark="reit"></div></div>
+  </div>
+  <div class="src"><span><b>数据来源：</b>FRED (`SP500`, `CSUSHPINSA`, `DGS10`, `MORTGAGE30US`)、NAR (10月报告)、美联储 Z.1 (Q2-26)、FHFA、Morningstar，截至 2026年12月5日。</span><span>微缩趋势线 = 2021–2026 走势</span></div>
+  <aside class="notes">[05:00-06:30] Scan the ten live cross-asset gauges contrasting equities at 7,401 ($74.0T household holdings) with existing home sales frozen at 3.75M under 7.21% mortgages.</aside>
+  <aside class="notes-zh">[05:00-06:30] 扫视十张实时卡片，最震撼的反差在于“冰与火”：第一行标普500在7,401点、股房比值22.04倍、家庭持股市值74万亿美元（占净资产37.8%，高于房产的49.8万亿）；而第四卡片的二手房年化销量仅有375万套（2010年8月以来最冷），NAR负担指数徘徊在105附近的历史低位。与此同时，家庭房屋净值高达35.8万亿美元、整体LTV仅28.1%，意味着这是一场“高净值冻结”而非“资不抵债崩盘”。</aside>
+</section>
+
+<!-- ============ 05 · METHODOLOGY & EQUATIONS ============ -->
+<section class="slide" data-t="up" data-section="开篇" data-title="方法论与核心定价方程">
+  <div class="rv kicker">跨资产投研方法论 <span class="tag-r">理论锚点与定量恒等式</span></div>
+  <h2 class="rv">严谨的跨资产研究框架：<em>五大步骤与三大核心定价方程</em></h2>
+  <div class="flow">
+    <div class="card step rv"><div class="sn">STEP 01</div><h4>长周期实证对齐</h4><p>消除通胀幻觉与杠杆差异，统一用“名义/实际指数 + 含杠杆总回报”刻画50年股房关系。</p></div>
+    <div class="arrow rv">→</div>
+    <div class="card step rv"><div class="sn">STEP 02</div><h4>宏观范式识别</h4><p>区分<b>流动性共振</b>、<b>贴现率压制</b>、<b>杠杆危机</b>与<b>成本通胀</b>四大体制下的相关性符号。</p></div>
+    <div class="arrow rv">→</div>
+    <div class="card step rv"><div class="sn">STEP 03</div><h4>微观传导拆解</h4><p>穿透按揭金手铐、现金流久期、Z.1财富效应与沃什 SOMA 缩表对 MBS 利差的挤压。</p></div>
+    <div class="arrow rv">→</div>
+    <div class="card step rv"><div class="sn">STEP 04</div><h4>情景树与临界模拟</h4><p>量化 10Y 美债与 MBS 利差跌破多少才能“解冻”65.6%低息锁仓，驱动估值收敛。</p></div>
+    <div class="arrow rv">→</div>
+    <div class="card step rv"><div class="sn">STEP 05</div><h4>链条时序映射</h4><p>按照流动性梯度落地交易：<b>公募 REITs → 建筑商股票 → 实体住宅/CRE</b>。</p></div>
+  </div>
+  <div class="eq-strip rv">
+    <div class="eq-box"><span class="ek">Poterba 住房用户成本方程</span><span class="ev2">uc = (i_m + τ_p)(1−τ_y) + δ + m − E[π_h]</span></div>
+    <div class="eq-box"><span class="ek">股房相对收益率利差 (Equity vs RE)</span><span class="ev2">Spread = Earnings_Yield − (Cap_Rate + g_rent − δ)</span></div>
+    <div class="eq-box"><span class="ek">按揭金手铐锁定楔子 (Lock-In Wedge)</span><span class="ev2">Wedge = r_market (7.21%) − r_stock (~4.0%) = +321bp</span></div>
+  </div>
+  <div class="lenses">
+    <div class="lens rv"><b class="cy">◆ 资金与利率渠道</b><span>贴现率久期、按揭传导与联储 SOMA 久期收缩</span></div>
+    <div class="lens rv"><b class="gd">◆ 资产负债表渠道</b><span>双向财富效应 (MPC差异) 与 28.1% LTV 缓冲垫</span></div>
+    <div class="lens rv"><b class="or">◆ 实体供给与通胀</b><span>锁定效应缩减二手供给 + 建筑/关税重置成本</span></div>
+    <div class="lens rv"><b class="vi">◆ 资本市场映射</b><span>REITs/建筑商领先实体 6–18 个月的价格发现</span></div>
+  </div>
+  <aside class="notes">[06:30-08:00] Anchor the framework in Poterba's User Cost equation, the Equity Earnings Yield vs Housing Cap Rate spread, and the +321bp Lock-In Wedge.</aside>
+  <aside class="notes-zh">[06:30-08:00] 正式展开前，先锁定全篇的三条定量骨架：第一是波尔特巴（Poterba）住房用户成本公式，当按揭利率从3%跳升至7.21%、而预期房价涨幅放缓至2%时，持有/新购房产的用户成本飙升，直接压低新买家出价；第二是股房相对收益率利差，标普500盈利收益率对5.06%无风险利率已相当紧绷；第三是“金手铐锁定楔子”高达+321bp，这是解释为何交易量崩了但房价不崩的唯一钥匙。</aside>
+</section>
+
+<!-- ============ 06 · DIVIDER I ============ -->
+<section class="slide divider" data-t="iris" data-section="一 · 历史实证" data-title="第一章 · 五十年长周期实证">
+  <div class="big">I</div>
+  <div class="rv chap">第一章 · 1973–2026 五十年历史实证</div>
+  <h1 class="rv">共振，还是<br>跷跷板？</h1>
+  <p class="rv">从滞胀70年代、科网泡沫的“股跌房涨”、2008年信贷反转引爆，到2022–2026年“高利率下的百年剪刀差”。</p>
+  <div class="bar"></div>
+  <aside class="notes">[08:00-08:30] Chapter I transition: testing whether US housing and equities move together or act as a seesaw across fifty years.</aside>
+  <aside class="notes-zh">[08:00-08:30] 进入第一章：用过去50年（1973–2026）的硬数据回答一个直觉问题——美股和美房到底是同步共振，还是此消彼长的跷跷板？</aside>
+</section>
+
+<!-- ============ 07 · LONG CYCLE RATIO 22.04x ============ -->
+<section class="slide" data-t="up" data-section="一 · 历史实证" data-title="百年剪刀差 22.04×">
+  <div class="rv kicker">五十年相对估值长周期 <span class="tag-r">S&amp;P 500 / Case-Shiller HPI (1975–2026)</span></div>
+  <h2 class="rv">百年剪刀差：<em>标普500 / 房价指数比值飙至 22.04× 历史极值</em></h2>
+  <p class="rv sub">单位标普500点数可兑换的 Case-Shiller 全美房价指数倍数（1975–2026）。历史上每次偏离 ±2σ 均伴随跨周期均值回归。</p>
+  <div class="g2">
+    <div class="chart-host rv" data-chart="ratioHist" style="width:1100px;height:570px"></div>
+    <div class="side">
+      <div class="card rv r"><div class="stat"><div class="v gd">22.04×</div><div class="l">2026年12月比值 (7,401 / 335.75)，较 1975–2026 长期中枢 (~10.5×) 溢价逾一倍</div></div></div>
+      <div class="card rv r"><h4>历史极值后的均值回归规律</h4>
+        <ul>
+          <li><b>2000 科网峰值 (15.0×)：</b>随后3年标普腰斩、房价大涨，比值急落至 <b>6.8×</b>。</li>
+          <li><b>2006 地产泡沫底 (7.0×)：</b>房市过热而股市估值温和，随后5年地产出清。</li>
+          <li><b>2021 零利率峰值 (17.1×)：</b>2022加息令比值回落至 13.1×，但 AI 浪潮将其推破 <b>22×</b>。</li>
+        </ul>
+      </div>
+      <div class="callout rv r"><b>核心推论：</b>极端比值并不意味着“明天就会崩盘”，但它决定了未来 3–5 年<b>边际赔率明显向实体及上市地产资产倾斜</b>。</div>
+    </div>
+  </div>
+  <div class="src"><span><b>数据来源：</b>S&amp;P Dow Jones Indices、FRED (`CSUSHPINSA`, `SP500`)，1975–2026年12月（早期年份用 Shiller/FHFA 回溯拼接）。</span><span>虚线 = 历史长期均值与 2000 年峰值锚</span></div>
+  <aside class="notes">[08:30-10:45] Highlight the S&P 500 / Case-Shiller ratio hitting 22.04x vs 15.0x in 2000 and 7.0x in 2006. Explain how mean reversion works across multi-year horizons.</aside>
+  <aside class="notes-zh">[08:30-10:45] 这张图是跨资产配置的“北极星”。纵轴是标普500指数除以Case-Shiller全美房价指数。1987年只有3.7倍，2000年互联网泡沫顶峰冲到15倍，2006年地产大泡沫顶峰反而回落到7倍，2021年底是17.1倍，而今天（2026年12月）达到了惊人的22.04倍！历史告诉我们，当比值拉大到极致（例如2000年的15倍）之后，未来3–5年往往不是靠一种资产单独暴涨，而是通过“股市滞涨/回吐 + 房产补涨或抗跌”实现均值回归。</aside>
+</section>
+
+<!-- ============ 08 · LEAD-LAG EMPIRICS ============ -->
+<section class="slide" data-t="flip" data-section="一 · 历史实证" data-title="领先与滞后交叉相关">
+  <div class="rv kicker">计量实证：领先-滞后结构 <span class="tag-r">美联储研究与 VAR 交叉相关</span></div>
+  <h2 class="rv">谁领先谁？<em>常规周期股市领先 2–4 季，信贷危机房市反向引爆</em></h2>
+  <p class="rv sub">标普500 同比变化与滞后 k 季度 Case-Shiller 同比变化的相关系数分布（正值 k 代表股市领先房价 k 个季度）。</p>
+  <div class="g2">
+    <div class="chart-host rv" data-chart="leadLag" style="width:1100px;height:570px"></div>
+    <div class="side">
+      <div class="card rv r"><div class="stat"><div class="v cy">+2 至 +4 季</div><div class="l">常规周期中股市对实体房价的峰值领先窗口（相关性约 0.45–0.58）</div></div></div>
+      <div class="card rv r"><h4>为何股市总比房子快半拍？</h4>
+        <ul>
+          <li><b>交易摩擦差异：</b>股票毫秒级连续报价；房产需看房、批贷、过户，平均成交周期 45–90 天。</li>
+          <li><b>指数统计平滑：</b>Case-Shiller 采用 3 个月移动平均与重复交易法，天然再滞后 2–3 个月。</li>
+          <li><b>例外情景 (2006–08)：</b>当房价下跌触发银行抵押品减值与系统性缩表时，房市领先股市下跌（k &lt; 0）。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="src"><span><b>数据来源：</b>美联储 FEDS 学术研究、达拉斯联储与 Reading 大学跨资产 VAR 实证综述；1988–2025 样本滚动测算。</span><span>k &gt; 0 表示标普500领先房价变化</span></div>
+  <aside class="notes">[10:45-12:30] Contrast normal-cycle cross-correlation (stocks lead housing by 2-4 quarters due to liquidity and Case-Shiller 3M smoothing) with the 2006-09 GFC reversal.</aside>
+  <aside class="notes-zh">[10:45-12:30] 为什么“股先动、房后动”？青色柱子代表常规周期的交叉相关系数：在滞后2到4个季度（6–12个月）时相关性达到峰值，因为股票是瞬时连续定价的流动性资产，而房地产从政策见底、看房签单到Case-Shiller三期移动平均指数体现，天然存在半年到一年的传导时滞。但看红色柱子（2006–2009次贷危机）：相关性重心跑到负半轴（房价提前见顶），因为那是一场由次级房贷违约先打穿银行资本金、再引爆股市的系统性逆向冲击。</aside>
+</section>
+
+<!-- ============ 09 · REGIME CORRELATION ============ -->
+<section class="slide" data-t="zoom" data-section="一 · 历史实证" data-title="非平稳相关性四大范式">
+  <div class="rv kicker">非平稳相关性矩阵 <span class="tag-r">股房为何有时同涨、有时对冲？</span></div>
+  <h2 class="rv">相关性并非常数：<em>决定股房“同涨”或“跷跷板”的四大宏观范式</em></h2>
+  <p class="rv sub">基于美联储“信贷条件 × 冲击来源”二维矩阵：仅看单一历史相关系数（~0.25）在实战中极具误导性。</p>
+  <div class="g2e" style="margin-top:26px">
+    <div class="card rv s" style="border-color:rgba(61,220,151,.32)">
+      <div style="display:flex;justify-content:space-between;align-items:center"><h4 class="up">范式 A · 流动性/QE 同向扩张</h4><span class="mono up" style="font-weight:800;font-size:24px">ρ ≈ +0.72</span></div>
+      <p style="margin-top:8px"><b>典型年份：</b>2012–2019、2020–2021（零利率 + QE）。</p>
+      <ul style="margin-top:10px">
+        <li><b>驱动力：</b>无风险贴现率全面下行，股市估值扩张与低按揭利率同步推升需求。</li>
+        <li><b>资产表现：</b>股票大涨 + 房价普涨，财富效应互相正反馈强化。</li>
+      </ul>
+    </div>
+    <div class="card rv s" style="border-color:rgba(79,209,255,.32)">
+      <div style="display:flex;justify-content:space-between;align-items:center"><h4 class="cy">范式 B · 估值轮动跷跷板</h4><span class="mono cy" style="font-weight:800;font-size:24px">ρ ≈ −0.55</span></div>
+      <p style="margin-top:8px"><b>典型年份：</b>2000–2002（科网泡沫破裂 + 降息托底）。</p>
+      <ul style="margin-top:10px">
+        <li><b>驱动力：</b>权益高估值刺破但居民杠杆健康，美联储降息直接引流资金进入低息房贷。</li>
+        <li><b>资产表现：</b>标普腰斩 (−45%)，而全美房价逆势上行 +30%，房产成为避险港湾。</li>
+      </ul>
+    </div>
+    <div class="card rv s" style="border-color:rgba(255,92,108,.35)">
+      <div style="display:flex;justify-content:space-between;align-items:center"><h4 class="dn">范式 C · 信贷坍塌双杀</h4><span class="mono dn" style="font-weight:800;font-size:24px">ρ ≈ +0.84</span></div>
+      <p style="margin-top:8px"><b>典型年份：</b>2007–2009（次贷危机与银行去杠杆）。</p>
+      <ul style="margin-top:10px">
+        <li><b>驱动力：</b>抵押品价值下跌摧毁银行表内信用创造，流动性枯竭通杀所有风险资产。</li>
+        <li><b>资产表现：</b>全美房价 −27%，标普500 最大回撤 −57%，股房呈现极端正相关暴跌。</li>
+      </ul>
+    </div>
+    <div class="card rv s" style="border-color:rgba(245,196,81,.35)">
+      <div style="display:flex;justify-content:space-between;align-items:center"><h4 class="gd">范式 D · 高利率与AI结构性楔子 (当下)</h4><span class="mono gd" style="font-weight:800;font-size:24px">量缩价僵</span></div>
+      <p style="margin-top:8px"><b>典型年份：</b>2022–2026（快加息 + 锁息盾牌 + AI算力繁荣）。</p>
+      <ul style="margin-top:10px">
+        <li><b>驱动力：</b>7%按揭冻结二手交易但存量锁定保护价格；同时低负债科技巨头靠AI盈利大涨。</li>
+        <li><b>资产表现：</b>股市强牛 (+93% vs 22低点)，名义房价横盘微涨、实际阴跌。</li>
+      </ul>
+    </div>
+  </div>
+  <div class="src"><span><b>理论依据：</b>美联储关于相关性非平稳性（Non-stationary Equity-Housing Coupling）及金融周期溢出文献；相关系数为阶段收益率方向性特征值。</span><span>核心变量：信贷可获得性与资产负债表健康度</span></div>
+  <aside class="notes">[12:30-14:30] Explain why the average 50-year correlation (~0.25) is misleading: correlation flips between +0.72 (QE sync), -0.55 (2000 rotation seesaw), +0.84 (2008 credit crash), and today's AI/rate wedge.</aside>
+  <aside class="notes-zh">[12:30-14:30] 很多分析直接算一个50年平均相关系数（大约0.25）然后说“股房弱相关”，这在实战中会致命。因为股房相关性高度依赖于宏观体制：（A）QE放水期是+0.72同涨；（B）2000年科网泡沫破灭时变成-0.55的跷跷板，股市资金避险涌入实体房；（C）2008年信贷危机变成+0.84双杀；（D）2022–2026年则是独特的“AI高增长+高利率锁息楔子”，导致股市一路奔牛而房市陷入量缩价僵。</aside>
+</section>
+
+<!-- ============ 10 · SIX HISTORICAL CYCLES TABLE ============ -->
+<section class="slide" data-t="up" data-section="一 · 历史实证" data-title="1973–2026 六大历史周期对照">
+  <div class="rv kicker">历史周期解剖学 <span class="tag-r">1973–2026 六大跨资产回合</span></div>
+  <h2 class="rv">六大历史周期全景对照：<em>通胀、利率与杠杆如何重塑股房胜负</em></h2>
+  <table class="cmp rv">
+    <thead>
+      <tr>
+        <th style="width:16%">历史时期</th>
+        <th style="width:20%">核心宏观催化</th>
+        <th style="width:16%">标普 500 表现</th>
+        <th style="width:18%">全美房价 (名义 / 实际)</th>
+        <th style="width:15%">利率环境</th>
+        <th style="width:15%">跨资产核心赢家</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><b>1973–1982</b><br><small style="color:var(--mute)">大滞胀年代</small></td>
+        <td>两次石油危机 + 高通胀预期失控</td>
+        <td class="n dn">名义平滞 / 实际 −50%+</td>
+        <td class="n up">名义大涨 / 实际稳健微升</td>
+        <td>30Y房贷冲至 18.4%</td>
+        <td class="gd"><b>实物房产 &amp; 大宗商品</b></td>
+      </tr>
+      <tr>
+        <td><b>1990–1991</b><br><small style="color:var(--mute)">储贷危机衰退</small></td>
+        <td>海湾战争 + S&amp;L 商业地产坏账出清</td>
+        <td class="n">快速回撤 −20% 后V型反转</td>
+        <td class="n">名义平盘 / 东北与加州下跌</td>
+        <td>联储降息至 3.0%</td>
+        <td class="cy"><b>美股快速夺回领先</b></td>
+      </tr>
+      <tr class="hl">
+        <td><b>2000–2003</b><br><small style="color:var(--mute)">科网泡沫破裂</small></td>
+        <td>TMT估值刺破 + 格林斯潘连续降息</td>
+        <td class="n dn">最大回撤 −49%</td>
+        <td class="n up">名义 +35% / 实际 +24%</td>
+        <td>30Y房贷从 8.5% 降至 5.2%</td>
+        <td class="up"><b>住宅房产完胜 (跷跷板)</b></td>
+      </tr>
+      <tr>
+        <td><b>2006–2011</b><br><small style="color:var(--mute)">次贷大萧条</small></td>
+        <td>高LTV次贷违约 + 银行系统流动性枯竭</td>
+        <td class="n dn">2007–09 腰斩 −57%</td>
+        <td class="n dn">名义 −27% / 实际 −34%</td>
+        <td>0%利率 + QE1/2 启动</td>
+        <td class="dn"><b>系统双杀 (美债唯一避险)</b></td>
+      </tr>
+      <tr>
+        <td><b>2012–2021</b><br><small style="color:var(--mute)">QE长牛与疫后放水</small></td>
+        <td>居民去杠杆完成 + ZIRP + $5T刺激</td>
+        <td class="n up">十年翻近4倍 (1,258→4,766)</td>
+        <td class="n up">2012–21翻倍 (134→279)</td>
+        <td>30Y房贷跌至 2.65% 新低</td>
+        <td class="up"><b>股房全面共振大牛市</b></td>
+      </tr>
+      <tr class="hl">
+        <td><b>2022–2026</b><br><small style="color:var(--mute)">双轮冲击与AI时代</small></td>
+        <td>+525bp加息 + 霍尔木兹冲击 + AI基建</td>
+        <td class="n up">22跌−19%后狂飙至 7,401</td>
+        <td class="n">名义+20% / 25–26实际−1.6%</td>
+        <td>30Y房贷飙至 7.21% (锁息)</td>
+        <td class="gd"><b>AI美股 &amp; 算力REITs领跑</b></td>
+      </tr>
+    </tbody>
+  </table>
+  <div class="src"><span><b>数据来源：</b>BEA、BLS、S&amp;P DJI、Case-Shiller / Shiller 历史序列、Freddie Mac PMMS。</span><span>高亮行 = 最具借鉴意义的“轮动原型”与“本轮现状”</span></div>
+  <aside class="notes">[14:30-16:15] Compare all six cycles from 1973-1982 stagflation through 2000-2003 seesaw, 2006-2011 GFC, and 2022-2026 rate/AI divergence.</aside>
+  <aside class="notes-zh">[14:30-16:15] 把六轮历史大周期放在一张表上，规律一目了然：在1970年代大滞胀中，高通胀杀伤了股票的估值倍数，而实体房产靠租金和通胀对冲跑赢；2000–2003年则是经典的跷跷板，标普腰斩而降息把资金送进房市；2012–2021年靠零利率实现股房共舞；而2022–2026年之所以特殊，是因为加息+AI资本开支叠加65.6%的房贷锁定，造就了“股市创7,401点新高、房市名义僵持但实际温和出清”的罕见局面。</aside>
+</section>
+
+<!-- ============ 11 · RETURN & LEVERAGE TRUTH ============ -->
+<section class="slide" data-t="flip" data-section="一 · 历史实证" data-title="收益、波动与杠杆真相">
+  <div class="rv kicker">风险收益归因 <span class="tag-r">无杠杆房价 vs 4倍按揭杠杆 vs 公募REITs vs 美股</span></div>
+  <h2 class="rv">长期收益真相：<em>无杠杆房产跑输美股，30年固定杠杆改变游戏规则</em></h2>
+  <p class="rv sub">1990–2026 年化总回报（含分红/净租金估算）与年化波动率对比：看清“资产本身回报”与“金融工程杠杆”的区别。</p>
+  <div class="g2">
+    <div class="chart-host rv" data-chart="retLev" style="width:1090px;height:565px"></div>
+    <div class="side">
+      <div class="card rv r"><div class="stat"><div class="v up">~10.6% vs ~4.7%</div><div class="l">标普500年化全收益 (~10.6%) 显著高于全美无杠杆住宅价格年化涨幅 (~4.7%)</div></div></div>
+      <div class="card rv r"><h4>美国居民买房的真正“作弊码”</h4>
+        <ul>
+          <li><b>低息无追缴杠杆：</b>20%首付（5倍初始杠杆）+ 30年固定无追保（No Margin Call）期权。</li>
+          <li><b>净租金+免税红利：</b>隐含约 3.0–3.5% 净等价租金回报，且自住房增值享 $250k/$500k 免税额。</li>
+          <li><b>2026年悖论：</b>当按揭利率 (7.21%) 高于全美住宅毛租售比 (~4.5–5.0%) 时，<b>新买家的“正杠杆效应”暂时反转为负利差</b>。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="src"><span><b>测算口径：</b>1990–2026年化复合估算。标普500含股息再投资；无杠杆住宅总回报含约 3.2% 估算净租金；4×杠杆按揭按 2020–21 锁息周期均值模型估算。</span><span>数据来源：S&amp;P DJI、NAREIT、FHFA、Jordà-Schularick-Taylor 数据库框架</span></div>
+  <aside class="notes">[16:15-18:00] Dissect unlevered vs levered housing returns: unlevered housing (~4.7% price + ~3.2% net rent) lags S&P 500 (~10.6% TR), while 30Y fixed non-callable leverage explains homeowner wealth creation—until 7.21% mortgage rates create negative carry for new buyers.</aside>
+  <aside class="notes-zh">[16:15-18:00] 很多投资人直观觉得“买房比炒股赚钱”，数据却给出更精准的答案：过去三十多年，全美无杠杆房价年化涨幅只有约4.7%，即使加上约3.2%的净等价租金，仍低于标普500含股息约10.6%的年化总回报；但美国家庭之所以能靠房子致富，靠的是“20%首付、30年固定利率、且永不爆仓追保（No Margin Call）”的超级结构性杠杆。关键在于：今天7.21%的房贷利率已经反超多数城市的净租金收益率，新买家失去了正息差，这是目前实体房市买盘冰封的财务本质。</aside>
+</section>
+
+<!-- ============ 12 · 3-LAYER TRANSMISSION CASCADE ============ -->
+<section class="slide" data-t="zoom" data-section="一 · 历史实证" data-title="地产链三层传导时序">
+  <div class="rv kicker">地产内部价格发现链 <span class="tag-r">流动性梯度传导时序</span></div>
+  <h2 class="rv">地产链三层传导时序：<em>公募 REITs → 住宅建筑商 → 实体房价</em></h2>
+  <p class="rv sub">地产并非铁板一块。从二级市场权益定价到一级市场水泥砖瓦，存在清晰的 6–18 个月流动性传导梯队。</p>
+  <div class="g2">
+    <div class="chart-host rv" data-chart="cascade" style="width:1090px;height:565px"></div>
+    <div class="side">
+      <div class="card rv r"><h4>第一棒：公募 REITs (VNQ) — 领先 9–18 月</h4><p>2022–23 提前重挫、计提减值；2026年率先凭低 P/FFO 估值修复与 AI 数据中心租约实现双位数正回报。</p></div>
+      <div class="card rv r"><h4>第二棒：住宅建筑商 (XHB/ITB) — 领先 6–12 月</h4><p>靠“买断按揭利率 (Rate Buydowns)”填补二手房供给缺口；但 2026 下半年受 7.21% 利率与独栋许可下滑压制，走势转为震荡分化。</p></div>
+      <div class="callout rv r"><b>第三棒：实体住宅 &amp; 私募 CRE — 滞后 12–18 月：</b>估值调整最慢，往往在 REITs 见底回升一年半后才迎来成交量与实际价格的实质性反转。</div>
+    </div>
+  </div>
+  <div class="src"><span><b>数据来源：</b>FTSE NAREIT、S&amp;P Homebuilders Select Industry、Case-Shiller、NCREIF；2021–2026 标准化周期形态对照。</span><span>核心启示：配置轮动必须按流动性由高到低逐级切入</span></div>
+  <aside class="notes">[18:00-19:45] Trace the 3-layer real estate transmission cascade: Public REITs (VNQ) lead by 9-18m, Homebuilders (XHB) lead by 6-12m, and Physical Case-Shiller / NCREIF lag by 12-18m.</aside>
+  <aside class="notes-zh">[18:00-19:45] 在实战投资中，“房地产”内部存在三个节奏完全不同的品种。第一棒是公募REITs（如VNQ），它是交易在交易所里的不动产，利率拐点一出现立刻重估，因此2026年REITs已经率先走出了修复行情；第二棒是住宅建筑商（XHB），过去三年因为二手房锁死、买家被迫买新房而赚得盆满钵满，但2026下半年被7.21%利率拖累开始滞涨；第三棒才是实体住宅和私募商业地产，它们滞后12–18个月，目前正处于筑底期。</aside>
+</section>
+
+<!-- ============ 13 · DIVIDER II ============ -->
+<section class="slide divider" data-t="iris" data-section="二 · 底层逻辑" data-title="第二章 · 六大底层传导机制">
+  <div class="big">II</div>
+  <div class="rv chap">第二章 · 微观结构与宏观齿轮</div>
+  <h1 class="rv">六大底层逻辑：<br>为何本轮规律“失效”？</h1>
+  <p class="rv">贴现率非对称 · 30年固定按揭金手铐 · 双向财富效应 · 净值护城河与沃什缩久期 · 重置成本底 · 区域与业态大裂变。</p>
+  <div class="bar"></div>
+  <aside class="notes">[19:45-20:15] Chapter II transition: dissecting the six structural transmission mechanisms explaining why high rates froze housing without crushing equities.</aside>
+  <aside class="notes-zh">[19:45-20:15] 进入第二章：为什么2022–2026年的高利率几乎把二手房成交冻死，却没把美股拉入熊市？背后是六大底层结构齿轮在同时运转。</aside>
+</section>
+
+<!-- ============ 14 · MECHANISM 1: DISCOUNT RATE & DURATION ============ -->
+<section class="slide" data-t="up" data-section="二 · 底层逻辑" data-title="机制一 · 贴现率与久期非对称">
+  <div class="rv kicker">传导机制 01 · 利率敏感度 <span class="tag-r">现金流久期 vs 债务再融资墙</span></div>
+  <h2 class="rv">贴现率非对称：<em>为何 5.06% 美债冻死房市，却未杀伤美股巨头？</em></h2>
+  <p class="rv sub">同样面对 10Y 美债重返 5% 关口，边际购房者承受 +85% 月供冲击，而标普科技龙头净现金充沛且受 AI 盈利增速对冲。</p>
+  <div class="g2">
+    <div class="chart-host rv" data-chart="durAsym" style="width:1080px;height:560px"></div>
+    <div class="side">
+      <div class="card rv r"><div class="stat"><div class="v dn">+85% 月供冲击</div><div class="l">买一套 $417k 住宅（20%首付），按揭利率从 3.0% 升至 7.21%，月本息从 <b>$1,406</b> 暴增至 <b>$2,267</b></div></div></div>
+      <div class="card rv r"><h4>标普500 为何对 5% 美债“免疫”？</h4>
+        <ul>
+          <li><b>企业锁低息债：</b>标普500非金融企业平均债务久期超7年，利息净支出占EBIT比重处于数十年低位。</li>
+          <li><b>AI 分子端爆发：</b>Big-5 云厂商每季 $230B 资本开支由经营现金流内生驱动，EPS 增长 (+15%+) 压过贴现率上行。</li>
+          <li><b>脆弱尾巴在非盈利股：</b>真正被 5% 利率杀伤的是小盘高杠杆股 (R2K) 与写字楼 CRE，而非标普权重股。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="src"><span><b>测算口径：</b>$416,700 中位房价 × 80% LTV ($333,360 贷款额) 等额本息月供对比；标普500企业利息覆盖率与 Big-5 资本开支源自 FactSet / SEC 10-Q。</span><span>核心矛盾：分子端盈利弹性分化</span></div>
+  <aside class="notes">[20:15-22:00] Explain Mechanism 1: 5.06% UST and 7.21% mortgages drive an +85% monthly payment shock (+$861/mo on a median home), whereas S&P mega-caps enjoy long-dated low-coupon debt and self-funded AI EPS expansion.</aside>
+  <aside class="notes-zh">[20:15-22:00] 第一个底层逻辑是“贴现率与现金流久期的极端非对称”。同样面对5.06%的10年期美债：对于买一套41.67万美元中位房子的新买家，按揭利率从3%变成7.21%，月供瞬间暴涨85%（每月多掏861美元），购买力直接腰斩；但反观标普500前十大权重股，它们不仅手里握着巨额净现金、此前锁定了超低息长债，更享受每季2300亿美元AI资本开支带来的盈利分子端爆发，从而完美对冲了分母端5%无风险利率的压制。</aside>
+</section>
+
+<!-- ============ 15 · MECHANISM 2: MORTGAGE LOCK-IN ============ -->
+<section class="slide" data-t="flip" data-section="二 · 底层逻辑" data-title="机制二 · 房贷“金手铐”效应">
+  <div class="rv kicker">传导机制 02 · 供给锁定壁垒 <span class="tag-r">FHFA 全国按揭数据库分布</span></div>
+  <h2 class="rv">30年固定房贷“金手铐”：<em>65.6% 锁定 5% 以下，造就“量缩价僵”</em></h2>
+  <p class="rv sub">全美存量未偿还房贷按利率区间分布（截至 2026年）。当市价利率高达 7.21% 时，换房等于放弃每年数千美元的利率补贴。</p>
+  <div class="g2">
+    <div class="chart-host rv" data-chart="lockIn" style="width:1090px;height:560px"></div>
+    <div class="side">
+      <div class="card rv r"><div class="stat"><div class="v gd">49.1% &lt; 4%</div><div class="l">19.2% 存量按揭利率低于 3%，29.9% 处于 3–4%，65.6% 低于 5%——构成史上最厚供给护城河</div></div></div>
+      <div class="card rv r"><div class="stat"><div class="v cy">3.75M SAAR</div><div class="l">二手房交易量跌回 2010 年谷底，但挂牌总库存仅 1.59M（仍显著低于疫情前 ~2.0M 常态）</div></div></div>
+      <div class="callout rv r"><b>供需双杀的均衡解：</b>需求被 7.21% 利率打掉，但存量二手房源同步被“金手铐”扣住，结果就是<b>成交量跌至冰点、价格却在低流动性中僵持不下</b>。</div>
+    </div>
+  </div>
+  <div class="src"><span><b>数据来源：</b>FHFA National Mortgage Database (2026分布)、Realtor.com、Freddie Mac PMMS (7.21%)、NAR (10月二手房报告)。</span><span>虚线 = 当前 7.21% 市场新发放利率</span></div>
+  <aside class="notes">[22:00-23:45] Walk through the FHFA mortgage rate distribution: 49.1% below 4%, 65.6% below 5% vs 7.21% market rate—explaining why existing home sales hit 3.75M while nominal prices stay sticky.</aside>
+  <aside class="notes-zh">[22:00-23:45] 第二个底层逻辑是美国独有的金融制度——30年固定利率“金手铐”。看这张FHFA存量按揭分布图：全美有19.2%的房贷利率在3%以下，49.1%在4%以下，高达65.6%在5%以下！只要你不卖房，你的利息就永远锁在4%左右；一旦卖房换房，新贷款立刻跳到7.21%。这就导致“想买的人买不起，有房的人绝不卖”，市场成交量萎缩到2010年以来的最低水平（375万套），但供给稀缺又把名义房价死死托在41.67万美元的高位。</aside>
+</section>
+
+<!-- ============ 16 · MECHANISM 3: WEALTH EFFECT & Z.1 ============ -->
+<section class="slide" data-t="zoom" data-section="二 · 底层逻辑" data-title="机制三 · 双向财富效应与居民表内挤出">
+  <div class="rv kicker">传导机制 03 · 美联储 Z.1 资产负债表 <span class="tag-r">Q2-2026 居民部门资产结构</span></div>
+  <h2 class="rv">双向财富效应：<em>$74.0T 股票市值 vs $49.8T 自住房产（比值 1.49× 新高）</em></h2>
+  <p class="rv sub">居民直接/间接持有的公司股票与自住房产市值演变（2000–2026）。股市暴涨反哺高端购房力，但房产对消费的边际效应更强。</p>
+  <div class="g2">
+    <div class="chart-host rv" data-chart="z1Wealth" style="width:1090px;height:560px"></div>
+    <div class="side">
+      <div class="card rv r"><div class="stat"><div class="v cy">1.49×</div><div class="l">2026年Q2居民持有股票 ($74.0T) 与自住房产 ($49.8T) 比值，远超 2000 科网时期的 ~1.1×</div></div></div>
+      <div class="card rv r"><h4>为什么房子比股票更能带动实体消费？</h4>
+        <ul>
+          <li><b>边际消费倾向 (MPC)：</b>实证测算房价每涨 $1 带动消费 <b>5–9 美分</b>；而股票每涨 $1 仅带动 <b>2–3 美分</b>。</li>
+          <li><b>原因在于覆盖面与变现：</b>股票高度集中于前10%高净值家庭；而房产普及率达 ~65% 且可通过 HELOC（Q3单季+$23B）直接加杠杆消费。</li>
+          <li><b>逆向挤出警告：</b>若美股出现 20% 级别回撤，顶豪/科技重镇 (如旧金山、西雅图) 的豪宅买盘将首当其冲失速。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="src"><span><b>数据来源：</b>美联储 Z.1 Financial Accounts (2026年9月11日发布 Q2-26 数据)、NBER 财富效应实证文献 (Case-Quigley-Shiller / Chodorow-Reich)。</span><span>Q2-26 家庭总净资产 = $195.9T</span></div>
+  <aside class="notes">[23:45-25:30] Contrast $74.0T in household equities with $49.8T in owner-occupied real estate (1.49x ratio), and explain the MPC asymmetry (5-9 cents per dollar of housing wealth vs 2-3 cents for equities).</aside>
+  <aside class="notes-zh">[23:45-25:30] 第三个底层逻辑是居民资产负债表里的“双向财富效应”。根据美联储Z.1最新报告，2026年Q2美国家庭总净资产高达195.9万亿美元，其中直接和间接持有的股票达到74万亿美元，而自住房产为49.8万亿美元，股房资产比达到创纪录的1.49倍！这有两层含义：一方面，科技股暴涨通过全款买房和HELOC支持了高端消费；但另一方面，学界实证表明房产的边际消费倾向（5–9美分）远高于股票（2–3美分），因为股市财富高度集中。一旦AI股票回撤，高端房产会迅速失去买盘支撑。</aside>
+</section>
+
+<!-- ============ 17 · MECHANISM 4: CREDIT CUSHION & WARSH MBS ============ -->
+<section class="slide" data-t="up" data-section="二 · 底层逻辑" data-title="机制四 · 净值护城河与沃什缩久期">
+  <div class="rv kicker">传导机制 04 · 信贷防线与央行操作 <span class="tag-r">28.1% LTV 护城河 vs +215bp 按揭利差</span></div>
+  <h2 class="rv">信贷周期双面镜：<em>71.9% 净值厚垫防崩盘，沃什 SOMA 缩久期撑高按揭利差</em></h2>
+  <p class="rv sub">为什么没有次贷危机？看居民房屋净值比率；为什么 10Y 降了按揭利率却下不来？看机构 MBS 利差与美联储缩表。</p>
+  <div class="g2">
+    <div class="chart-host rv" data-chart="creditMbs" style="width:1090px;height:560px"></div>
+    <div class="side">
+      <div class="card rv r"><div class="stat"><div class="v up">28.1% LTV</div><div class="l">全美自住房产 $49.8T 对应房贷仅 $14.0T，房屋净值安全垫高达 <b>71.9%</b>（2009年仅 ~46%）</div></div></div>
+      <div class="card rv r"><h4>沃什 (Warsh) 联储对房市的隐性紧缩</h4>
+        <ul>
+          <li><b>30Y房贷–10Y美债利差高达 ~215bp：</b>疫情前常态仅 ~170bp，额外 45–50bp 溢价源于银行撤离与联储 QT 减持 MBS。</li>
+          <li><b>SOMA 缩久期工作组：</b>沃什主张美联储资产端减少长期国债与机构 MBS 持仓、转向短久期国库券。</li>
+          <li><b>市场后果：</b>即使未来基准利率见顶，MBS 利差收窄缓慢仍将使房贷利率在较长时间内粘在 6.5%+。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="src"><span><b>数据来源：</b>美联储 Z.1 &amp; H.4.1、Freddie Mac PMMS、US Treasury H.15、CBO；截至 2026年12月。</span><span>净值比率 = (房产总值 − 房贷余额) / 房产总值</span></div>
+  <aside class="notes">[25:30-27:15] Explain Mechanism 4: the 71.9% home equity cushion ($35.8T equity / $49.8T real estate, 28.1% LTV) rules out forced selling, while Warsh's SOMA duration shortening keeps the 30Y mortgage-10Y UST spread elevated around 215-227bp.</aside>
+  <aside class="notes-zh">[25:30-27:15] 第四个底层逻辑解释了“为什么不崩”和“为什么难松”。左图青色柱子代表房屋净值安全垫：当前全美家庭房屋净值高达71.9%（LTV仅28.1%），而且2010年以后新发贷款几乎全是高信用分借款人，因此失业率只要不飙升到6%以上，绝不可能出现2008年的断供踩踏。但右边的橙色警报也很清晰：由于沃什领导的美联储组建工作组推动缩减长端国债与MBS持仓、转向短债，30年按揭与10年美债利差保持在215bp以上（常态170bp），额外增加了约50bp的融资阻力。</aside>
+</section>
+
+<!-- ============ 18 · MECHANISM 5: INFLATION & REPLACEMENT COST ============ -->
+<section class="slide" data-t="flip" data-section="二 · 底层逻辑" data-title="机制五 · 通胀与物理重置成本">
+  <div class="rv kicker">传导机制 05 · 通胀冲击极性 <span class="tag-r">需求拉动 vs 供给推升下的股房分歧</span></div>
+  <h2 class="rv">通胀机制与重置成本底：<em>短期利率杀估值，长期造价托住房价底线</em></h2>
+  <p class="rv sub">同样是通胀上行，温和再通胀与霍尔木兹式供给滞胀对美股和房产的打击路径截然不同。</p>
+  <div class="g2e" style="margin-top:26px">
+    <div class="card rv l">
+      <h4 class="cy">四象限通胀环境下的股房表现规律</h4>
+      <table class="cmp" style="margin-top:14px">
+        <thead><tr><th>通胀体制</th><th>标普 500</th><th>实体房产 / REITs</th><th>内在机理</th></tr></thead>
+        <tbody>
+          <tr><td>温和通胀 (2–3%)</td><td class="up"><b>领跑</b></td><td class="up">稳健上涨</td><td>盈利名义扩表 + 利率温和</td></tr>
+          <tr><td>高通胀供给冲击 (&gt;3.5%)</td><td class="dn"><b>承压杀估值</b></td><td class="gd"><b>名义抗跌 / 实际微跌</b></td><td>成本挤压毛利 vs 租金/造价托底</td></tr>
+          <tr><td>恶性滞胀 (1970s)</td><td class="dn">实际腰斩</td><td class="up"><b>实际保值</b></td><td>硬资产抗法币购买力贬值</td></tr>
+          <tr><td>通缩衰退 (&lt;1%)</td><td class="dn">盈利暴跌</td><td class="dn">去杠杆承压</td><td>名义现金流与抵押品双缩</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="card rv r">
+      <h4 class="gd">物理重置成本 (Replacement Cost) 的硬地板</h4>
+      <ul style="margin-top:12px">
+        <li><b>关税与建材刚性：</b>有效关税率维持在 <b>11.2% → 13.9%</b>（301条款），叠加熟练建筑工人短缺，导致独栋住宅建造成本居高不下。</li>
+        <li><b>建筑商开工收缩：</b>2026 下半年独栋住宅许可降至多年低位——当房价逼近重置成本时，新房供应自动削减，从供给侧锁死房价下行空间。</li>
+        <li><b>CPI 房租滞后红利尾声：</b>OER (业主等价租金) 仍滞后市场租金 12 个月，正缓步回落，这将在 2027 年帮助核心通胀降温，从而间接改善按揭预期。</li>
+      </ul>
+    </div>
+  </div>
+  <div class="src"><span><b>数据来源：</b>BLS CPI Shelter / OER 分项、美国人口普查局新屋开工与建筑成本指数、Yale Budget Lab 关税测算。</span><span>核心逻辑：重置成本高企限制新屋供应，构筑长期底部</span></div>
+  <aside class="notes">[27:15-28:45] Explain Mechanism 5: how inflation regime determines relative performance and how tariffs (11.2%->13.9%) plus construction labor scarcity create a hard replacement-cost floor for housing.</aside>
+  <aside class="notes-zh">[27:15-28:45] 第五个底层逻辑是通胀与物理重置成本。为什么很多空头预测美国房价要跌20%却屡屡落空？因为除开人口与需求，房子有“重置成本”这道物理硬地板。在当前11.2%–13.9%的关税墙和熟练建筑工人短缺下，土地、木材、铜铝和人工建安成本比2019年高出40%以上。一旦销售放缓，开发商立刻砍掉新屋开工（2026下半年独栋许可明显下滑），用减少增量供应的方式稳住了二手房的长期价格底部。</aside>
+</section>
+
+<!-- ============ 19 · MECHANISM 6: REGIONAL & CRE BIFURCATION ============ -->
+<section class="slide" data-t="zoom" data-section="二 · 底层逻辑" data-title="机制六 · 区域与业态大分化">
+  <div class="rv kicker">传导机制 06 · 结构性裂变 <span class="tag-r">2026年全美城市房价 &amp; 商业地产版图</span></div>
+  <h2 class="rv">区域与业态大裂变：<em>东北部紧缺领涨 vs 西雅图/阳光带回调，AI机房狂飙 vs 写字楼出清</em></h2>
+  <p class="rv sub">“全美均值 (+2.1%)”掩盖了剧烈分化：老工业带/东北部靠低库存与低估值跑赢，科技与疫情暴涨区承压；CRE 内部冰火两重天。</p>
+  <div class="g2">
+    <div class="chart-host rv" data-chart="metroCre" style="width:1090px;height:560px"></div>
+    <div class="side">
+      <div class="card rv r"><h4>住宅区域裂变：两类不同的股市映射</h4>
+        <ul>
+          <li><b>东北部/中西部 (+5% 至 +7%)：</b>芝加哥 (+6.9%)、纽约 (+5.8%) 因新增建设受限、老旧供给少，表现极具韧性。</li>
+          <li><b>阳光带与科技重镇 (−2% 至 +1%)：</b>西雅图 (−1.9%)、奥斯汀/佛州部分城市因新房供应过剩及高税险负担走弱，也最敏感于科技股波动。</li>
+        </ul>
+      </div>
+      <div class="card rv r"><h4>商业地产 (CRE) 内部重构</h4>
+        <ul>
+          <li><b>新基建赢家：</b>AI 数据中心 (EQIX/DLR)、医疗康养与近岸工业物流满租溢价，直接对接美股 AI 资本开支主题。</li>
+          <li><b>旧经济出清：</b>传统 B/C 级写字楼估值距峰值已跌 −35% 至 −50%，正通过折价处置与债权重组完成出清。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="src"><span><b>数据来源：</b>S&amp;P Cotality Case-Shiller 20城分项 (2026年9月)、NAREIT 商业地产分板块回报、CBRE / Green Street 估值监测。</span><span>投资启示：配置必须精选区域与业态，拒绝买“平均数”</span></div>
+  <aside class="notes">[28:45-30:30] Contrast Chicago (+6.9%) and NY (+5.8%) against Seattle (-1.9%), and highlight CRE bifurcation between AI Data Center REITs and impaired legacy Office CRE.</aside>
+  <aside class="notes-zh">[28:45-30:30] 第六个底层逻辑提醒我们：千万不要交易“全美平均数”。在2026年9月的Case-Shiller数据中，芝加哥涨了6.9%、纽约涨了5.8%，而疫情期间暴涨的西雅图下跌了1.9%，佛罗里达和德州部分阳光带城市也在消化高库存与高保险税费。商业地产的分化更加剧烈：受益于云巨头2300亿美元季度开支的数据中心、电力配套和医疗REITs高歌猛进，而老旧写字楼仍在经历35%–50%的深度折价出清。</aside>
+</section>
+
+<!-- ============ 20 · DIVIDER III ============ -->
+<section class="slide divider" data-t="iris" data-section="三 · 周期诊断" data-title="第三章 · 2026年12月周期诊断">
+  <div class="big">III</div>
+  <div class="rv chap">第三章 · 周期定位与定量实验室</div>
+  <h1 class="rv">2026年12月：<br>我们站在周期何处？</h1>
+  <p class="rv">揭开“16个月实际隐性出清”的真相，对比三资产温差，并用交互模型测算“按揭解冻临界点”。</p>
+  <div class="bar"></div>
+  <aside class="notes">[30:30-31:00] Chapter III transition: pinpointing exact cycle coordinates in December 2026 and quantifying the mortgage unfreeze threshold.</aside>
+  <aside class="notes-zh">[30:30-31:00] 进入第三章：把前两章的历史规律和六大机制合拢，精准标定2026年12月美股与美房各自的周期坐标。</aside>
+</section>
+
+<!-- ============ 21 · STEALTH REAL CORRECTION ============ -->
+<section class="slide" data-t="up" data-section="三 · 周期诊断" data-title="16个月实际隐性出清">
+  <div class="rv kicker">名义幻觉 vs 实际购买力出清 <span class="tag-r">2021–2026 名义/实际房价同比对照</span></div>
+  <h2 class="rv">隐藏的真相：<em>美国房价已通过“16个月实际阴跌 (−1.6%)”完成温和出清</em></h2>
+  <p class="rv sub">Case-Shiller 名义同比 (+2.1%) vs 经 CPI 通胀平减后的实际房价同比 (−1.6%)（2021年1月至2026年9月）。</p>
+  <div class="g2">
+    <div class="chart-host rv" data-chart="realHpi" style="width:1090px;height:560px"></div>
+    <div class="side">
+      <div class="card rv r"><div class="stat"><div class="v dn">连续 16 个月</div><div class="l">2025年6月至2026年9月，全美实际房价同比持续为负，累计隐性消化近 <b>4–5%</b> 的估值泡沫</div></div></div>
+      <div class="card rv r"><h4>“以时间换空间”的宏观意义</h4>
+        <ul>
+          <li><b>名义不跌保稳定：</b>由于名义价格维持 +2% 微涨，没有触发止损线或银行业负资产危机。</li>
+          <li><b>收入悄悄追赶：</b>过去三年名义薪资累计增长 ~12–13%，而名义房价几乎横盘，购买力正在缓慢修复。</li>
+          <li><b>为什么还需要一点时间？</b>目前房价收入比 (~4.7×) 仍高于疫情前 (~3.8×)，仍需 1–2 年温和通胀消化或利率回落才能完全均衡。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="src"><span><b>数据来源：</b>FRED (`CSUSHPINSA`, `CPIAUCSL`)、Freddie Mac PMMS；实际房价同比 = 名义房价同比 − 整体 CPI 同比。</span><span>阴影区 = 连续16个月实际房价负增长区间</span></div>
+  <aside class="notes">[31:00-32:45] Reveal the stealth correction: nominal Case-Shiller is +2.1% YoY, but against 3.7% CPI, real home prices have fallen -1.6% YoY for 16 straight months—digesting overvaluation through time rather than a 2008 crash.</aside>
+  <aside class="notes-zh">[31:00-32:45] 这是理解当前房市周期最关键的一页。很多人问“美国房价泡沫怎么还没破？”看青色和红色两条线的剪刀差就明白了：到2026年9月，Case-Shiller名义同比虽然是+2.1%，但因为整体CPI高达3.7%，经通胀平减后的“实际房价”已经连续16个月负增长（最新-1.6%）！这意味着美国房市正在走一条“名义微涨保信用、实际阴跌消泡沫”的路线——名义工资每年涨3.5%–4%，而房价基本原地踏步，用时间慢慢抹平过高的房价收入比。</aside>
+</section>
+
+<!-- ============ 22 · 3-ASSET THERMOMETER ============ -->
+<section class="slide" data-t="flip" data-section="三 · 周期诊断" data-title="八维跨资产温差仪">
+  <div class="rv kicker">三资产多因子体检 <span class="tag-r">美股 · 公募 REITs · 实体住宅 对比评分</span></div>
+  <h2 class="rv">八维跨资产温差仪：<em>美股偏热 (82) · REITs 修复 (58) · 实体房市冰封 (24)</em></h2>
+  <div class="tri-score" id="triScore">
+    <div class="tri-hdr">
+      <div>核心因子维度</div>
+      <div class="lg">
+        <span><i style="background:var(--green)"></i>标普 500 (均值 82)</span>
+        <span><i style="background:var(--gold)"></i>公募 REITs (均值 58)</span>
+        <span><i style="background:var(--cyan)"></i>实体住宅 (均值 24)</span>
+      </div>
+      <div>2026年12月实证读数对照</div>
+    </div>
+    <div class="tri-row rv"><div class="nm">相对估值分位<small>P/E · P/FFO · 房价收入比</small></div><div class="tri-bar"><i class="eq" data-pos="90"></i><i class="rt" data-pos="42"></i><i class="hs" data-pos="84"></i></div><div class="rd">美股远期PE偏贵；REITs P/FFO具性价比；房价收入比 <b>4.7×</b></div></div>
+    <div class="tri-row rv"><div class="nm">成交 / 流动性活跃度<small>换手率与成交周期</small></div><div class="tri-bar"><i class="eq" data-pos="86"></i><i class="rt" data-pos="68"></i><i class="hs" data-pos="14"></i></div><div class="rd">美股交易火热；二手房 <b>3.75M</b> 创16年最冷换手</div></div>
+    <div class="tri-row rv"><div class="nm">贴现率受压敏感度<small>利率与按揭成本挤压</small></div><div class="tri-bar"><i class="eq" data-pos="76"></i><i class="rt" data-pos="52"></i><i class="hs" data-pos="18"></i></div><div class="rd">AI盈利对冲5.06%美债；<b>7.21%</b> 按揭锁死新买盘</div></div>
+    <div class="tri-row rv"><div class="nm">盈利 / 现金流成长<small>EPS · FFO · 市场租金</small></div><div class="tri-bar"><i class="eq" data-pos="88"></i><i class="rt" data-pos="64"></i><i class="hs" data-pos="38"></i></div><div class="rd">AI资本开支拉动盈利；机房REITs高增；租金趋平</div></div>
+    <div class="tri-row rv"><div class="nm">居民 / 企业杠杆健康度<small>净现金 vs LTV 安全垫</small></div><div class="tri-bar"><i class="eq" data-pos="82"></i><i class="rt" data-pos="60"></i><i class="hs" data-pos="80"></i></div><div class="rd">巨头净现金充沛；家庭房屋LTV仅 <b>28.1%</b> 极稳健</div></div>
+    <div class="tri-row rv"><div class="nm">供给约束与稀缺性<small>回购注销 vs 锁息库存</small></div><div class="tri-bar"><i class="eq" data-pos="74"></i><i class="rt" data-pos="56"></i><i class="hs" data-pos="65"></i></div><div class="rd">美股回购持续；二手房库存 <b>1.59M</b> 受锁息制约</div></div>
+    <div class="tri-row rv"><div class="nm">资金净流入动量<small>ETF流向与家庭配置</small></div><div class="tri-bar"><i class="eq" data-pos="91"></i><i class="rt" data-pos="62"></i><i class="hs" data-pos="16"></i></div><div class="rd">家庭持股市值达 <b>$74T</b>；实体房买气处谷底</div></div>
+    <div class="tri-row rv"><div class="nm">未来3年均值回归赔率<small>2027–2029 隐含胜率</small></div><div class="tri-bar"><i class="eq" data-pos="42"></i><i class="rt" data-pos="78"></i><i class="hs" data-pos="72"></i></div><div class="rd">S&amp;P/房价达 <b>22.04×</b> 后，赔率重心转向地产链</div></div>
+  </div>
+  <div class="src"><span><b>测算框架：</b>基于过去20年历史分位数构建的跨资产冷热雷达（0 = 极度冰冻/低估，100 = 极度炽热/高估或强动能）。</span><span>结论：赔率与热度出现显著剪刀差，轮动蓄势中</span></div>
+  <aside class="notes">[32:45-34:15] Compare Equities (82), REITs (58), and Physical Housing (24) across 8 institutional factors, showing high equity momentum vs high multi-year mean-reversion odds in real estate.</aside>
+  <aside class="notes-zh">[32:45-34:15] 这张八维温差仪一眼看清三大资产在2026年12月的位置：绿点（美股）除了未来3年赔率偏低外，在动量、盈利、流动性上全线处于80–90的过热区间；黄点（公募REITs）恰好在50–70的修复甜蜜点；而青点（实体住宅）在成交、按揭承受力和买气上全部跌在15–25的冰点，但同时拥有极高的28.1%低LTV健康度与未来的均值回归赔率——这是典型的“右侧修复前夜”特征。</aside>
+</section>
+
+<!-- ============ 23 · INTERACTIVE SIMULATOR 1: UNFREEZE LAB ============ -->
+<section class="slide" data-t="zoom" data-section="三 · 周期诊断" data-title="交互模型一 · 房贷解冻临界点">
+  <div class="rv kicker">交互式跨资产临界模型 <span class="tag-r">拖动滑块或点击情景预设实时测算</span></div>
+  <h2 class="rv">交互式实验室：<em>10年美债与 MBS 利差降至何处才能“解冻”房市？</em></h2>
+  <p class="rv sub">调节四大核心宏观参数，实时计算 30Y 房贷利率、解锁存量房比例、年化成交量与 12 个月股房预期相对回报。</p>
+  <div class="g2" style="grid-template-columns:1.02fr 1.25fr;margin-top:20px" id="heSim">
+    <div class="col rv l" style="gap:12px">
+      <div class="ctrl-bar" style="margin-top:0" id="hePresets"></div>
+      <div class="slider-grp"><label><span>10年期美债收益率 (<b>10Y UST</b>)</span><b id="heUstVal">5.06%</b></label><input type="range" id="heUst" min="3.20" max="5.80" step="0.05" value="5.06"><small>2026年12月实值 5.06%；每降 50bp 显著降低按揭月供</small></div>
+      <div class="slider-grp"><label><span>30Y按揭–10Y美债利差 (<b>MBS Spread</b>)</span><b id="heSprVal">215bp</b></label><input type="range" id="heSpr" min="150" max="280" step="5" value="215"><small>当前约 215bp (受沃什SOMA缩久期支撑)；历史常态 ~170bp</small></div>
+      <div class="slider-grp"><label><span>家庭名义收入年增速 (<b>Wage YoY</b>)</span><b id="heIncVal">3.8%</b></label><input type="range" id="heInc" min="1.5" max="6.0" step="0.1" value="3.8"><small>工资增速若持续高于名义房价涨幅，可逐年修复房价收入比</small></div>
+      <div class="slider-grp"><label><span>标普 500 远期市盈率 (<b>SPX Fwd P/E</b>)</span><b id="hePeVal">22.5×</b></label><input type="range" id="hePe" min="15.0" max="25.0" step="0.5" value="22.5"><small>决定股市相对于 10Y 无风险收益率的股权风险溢价 (ERP) 空间</small></div>
+    </div>
+    <div class="col rv r" style="gap:12px">
+      <div class="sim-kpis" id="heKpis"></div>
+      <div class="card" style="padding:16px 20px"><div class="chart-host" id="heChart" style="width:860px;height:285px"></div></div>
+      <div class="callout" id="heReadout" style="font-size:17.5px"></div>
+    </div>
+  </div>
+  <div class="src"><span><b>模型逻辑：</b>基于 Poterba 购买力弹性、FHFA 存量利率分布累积解锁函数与 ERP 估值回归框架构建。</span><span>关键临界线：30Y房贷 &lt; 6.25% 触发流动性解冻</span></div>
+  <aside class="notes">[34:15-36:15] Run the interactive Unfreeze Simulator live: show that dropping 10Y UST to 4.10% and normalizing MBS spread to 170bp pushes mortgage rates below 6.0%, unlocking ~22% of locked homeowners and lifting sales toward 4.9M SAAR.</aside>
+  <aside class="notes-zh">[34:15-36:15] 现场演示我们的第一个交互模拟器！默认状态下（10Y美债5.06% + 利差215bp = 房贷7.21%），二手房成交量卡在375万套、未来12个月实际房价仍为负。现在点击第二个预设“2027温和解冻”：只要10Y美债回落到4.35%、MBS利差向185bp收敛，房贷利率就会跌破6.25%的关键心理防线，迅速释放15%以上的观望换房需求，把年化成交量推回460万套上方！如果跌入“AI降温+降息托底”情景，房贷重回5.7%，房地产就会彻底接过领涨接力棒。</aside>
+</section>
+
+<!-- ============ 24 · 3-ERA FORENSIC COMPARISON ============ -->
+<section class="slide" data-t="up" data-section="三 · 周期诊断" data-title="三时代法医级对比">
+  <div class="rv kicker">跨时代法医级对比 <span class="tag-r">2000 科网 vs 2008 次贷 vs 2026 AI与财政主导</span></div>
+  <h2 class="rv">为什么不是 2008，也不全同于 2000？<em>2026 的独特结构坐标</em></h2>
+  <table class="cmp rv">
+    <thead>
+      <tr>
+        <th style="width:19%">结构性解剖维度</th>
+        <th style="width:26%">2000年 科网泡沫顶峰</th>
+        <th style="width:26%">2008年 次贷危机前夕</th>
+        <th style="width:29%">2026年12月 (当前位置)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>S&amp;P / Case-Shiller 比值</td><td class="n">15.0× (股市偏高)</td><td class="n">7.0× (房市泡沫极值)</td><td class="n gd">22.04× (现代金融史新高)</td></tr>
+      <tr><td>股市领先龙头融资结构</td><td>高市梦率无盈利 + 电信举债</td><td>金融与周期股高杠杆</td><td class="up">Big-5 科技巨头充沛自由现金流</td></tr>
+      <tr><td>居民房屋净值垫 (LTV)</td><td>~58% 净值 (约42% LTV)</td><td class="dn">次贷泛滥；09年跌至 ~46%</td><td class="up"><b>71.9% 超厚安全垫 (28.1% LTV)</b></td></tr>
+      <tr><td>存量按揭利率结构</td><td>7.5–8.5% 浮动/高息重贷</td><td>大量 2/28 ARM 跳息毒贷</td><td class="cy"><b>65.6% 锁定 &lt;5% 30年固定利率</b></td></tr>
+      <tr><td>新屋供给 / 库存水平</td><td>供需温和平衡</td><td class="dn">严重过剩 (库存超10个月)</td><td>整体偏紧 (5.1个月，结构区域分化)</td></tr>
+      <tr><td>美联储货币约束</td><td>通胀温和 (2–3%)，降息空间大</td><td>通胀回落，可火速降息至0%</td><td class="dn"><b>核心PCE &gt;3% + 连超66个月，制约宽松</b></td></tr>
+      <tr><td>财政政策空间</td><td>财政盈余 (~2% GDP)</td><td>危机后快速推出 TARP/刺激</td><td class="dn"><b>6.2% 和平期赤字 + 100% 公债/GDP</b></td></tr>
+      <tr class="hl"><td><b>随后跨资产演变宿命</b></td><td class="cy"><b>剧烈跷跷板 (股跌房大涨)</b></td><td class="dn"><b>系统性双杀 (股−57%/房−27%)</b></td><td class="gd"><b>温和收敛 / 条件轮动 (高概率非崩盘)</b></td></tr>
+    </tbody>
+  </table>
+  <div class="src"><span><b>综合判定：</b>2026 年在估值极端度上酷似 2000 年，但在货币与财政约束下，更倾向于“分阶段渐进轮动”而非瞬间跷跷板。</span><span>数据来源：BEA、BLS、美联储 Z.1、FRED</span></div>
+  <aside class="notes">[36:15-38:00] Synthesize why 2026 resembles 2000 in valuation asymmetry (22.04x) and clean household credit, yet differs because sticky 3%+ Core PCE and 6.2% fiscal deficits cap how fast the Fed can cut rates.</aside>
+  <aside class="notes-zh">[36:15-38:00] 这一页直接回答投资人最关心的问题：未来会重演2008年还是2000年？答案非常清晰：绝不会重演2008年，因为全美房屋LTV只有28.1%且没有次贷ARM炸弹；在“股市比房市贵得太多”这一点上很像2000年（今天甚至比2000年更极端），但区别在于：2000年格林斯潘有充足的降息空间把资金赶进房市，而2026年沃什受制于3%以上的核心PCE与6.2%的财政赤字，无法轻易大水漫灌。因此，除非AI开支突然断档迫使联储急降息，否则最可能上演的是“有条件的温和收敛”。</aside>
+</section>
+
+<!-- ============ 25 · DIVIDER IV ============ -->
+<section class="slide divider" data-t="iris" data-section="四 · 轮动剧本" data-title="第四章 · 2027–2029 轮动剧本">
+  <div class="big">IV</div>
+  <div class="rv chap">第四章 · 情景推演与跨资产配置</div>
+  <h1 class="rv">2027–2029：<br>接力棒如何交接？</h1>
+  <p class="rv">四大概率加权轮动路径、非对称收敛扇形图、七大资产压力测试矩阵，与三步走落地顺序。</p>
+  <div class="bar"></div>
+  <aside class="notes">[38:00-38:30] Chapter IV transition: mapping the 2027-2029 rotation scenarios, stress tests, and public-to-private execution sequence.</aside>
+  <aside class="notes-zh">[38:00-38:30] 进入最后一章：把所有逻辑落地为2027–2029年的四大概率轮动剧本、可证伪交易路标和资产配置执行顺序。</aside>
+</section>
+
+<!-- ============ 26 · INTERACTIVE SCENARIO EXPLORER 2 ============ -->
+<section class="slide" data-t="zoom" data-section="四 · 轮动剧本" data-title="交互模型二 · 2027–2029 四大轮动情景">
+  <div class="rv kicker">概率加权轮动情景树 <span class="tag-r">点击卡片或按数字键 1–4 实时切换</span></div>
+  <h2 class="rv">2027–2029 四大轮动情景：<em>22.04× 剪刀差将如何收敛？</em></h2>
+  <div class="scn-btns rv" id="scnBtns"></div>
+  <div class="scn-body">
+    <div class="rv">
+      <div style="font:700 14px var(--sans);letter-spacing:.12em;color:var(--mute);margin-bottom:6px">标普500 / Case-Shiller 比值演进轨迹 (×) · 2026 → 2029E</div>
+      <div class="chart-host" data-chart="rotFan" style="width:940px;height:420px"></div>
+    </div>
+    <div class="rv">
+      <div class="scn-metrics" id="scnMetrics"></div>
+      <div class="scn-narr" id="scnNarr"></div>
+      <div class="wavg" id="wavg"></div>
+    </div>
+  </div>
+  <div class="src"><span><b>测算方法：</b>显式状态依存跨资产路径；概率加权期望值 E[X] = Σ pᵢ·Xᵢ。</span><span>按键盘 1、2、3、4 实时切换四大轮动剧本</span></div>
+  <aside class="notes">[38:30-41:00] Step through the 4 rotation scenarios (45% Grinding Convergence, 22% AI High-r* Bifurcation, 18% 2000-Style AI Capex Crack Baton Pass, 15% Energy Stagflation) and emphasize E[Ratio] converges from 22.04x toward ~20.2x by 2029.</aside>
+  <aside class="notes-zh">[38:30-41:00] 按1–4键实时切换2027–2029的四大轮动剧本：情景1“温和收敛（45%基准）”：12月加息至4.25%后长驻，2027下半年起缓慢降息带动30Y房贷在2028年破6.25%，标普小涨而实体房价从补涨与工资修复中走强，比值温和收敛至19.8倍；情景2“AI高r*续牛（22%）”：生产率继续狂飙，美债停留在5%以上，股市与算力REITs继续挤压传统住宅，比值走高至23.8倍；情景3“2000式AI断档交棒（18%）”：云巨头削减AI开支，美股回撤20%逼出快速降息，房贷破5.75%，实体住宅接过全市场接力棒（比值骤降至15.5倍）；情景4“能源滞胀（15%）”：高油价+加息压制股房双双跑输黄金与能源。注意概率加权期望：三年后比值均值收敛至约20.2倍！</aside>
+</section>
+
+<!-- ============ 27 · ASYMMETRIC FAN CHARTS ============ -->
+<section class="slide" data-t="flip" data-section="四 · 轮动剧本" data-title="非对称收敛扇形预测图">
+  <div class="rv kicker">跨资产风险偏态分布 <span class="tag-r">50% · 70% · 90% 置信区间</span></div>
+  <h2 class="rv">看清未来三年偏态：<em>股房比值尾向下收敛，实际房价将于 27H2 筑底转正</em></h2>
+  <p class="rv sub">借鉴英格兰银行 (BoE) 的两片正态非对称置信区间扇形图（2019–2026 实值及 2027E–2029E 概率区间）。</p>
+  <div class="g2e" style="margin-top:26px">
+    <div class="card rv l" style="padding:22px 24px">
+      <h4 class="gd">S&amp;P 500 / Case-Shiller 比值路径 (×)</h4>
+      <div class="chart-host" data-chart="boeRatio" style="width:780px;height:440px;margin-top:8px"></div>
+      <p style="font-size:16px;color:var(--mute);margin-top:8px">2029E 90%置信区间横跨 <b>14.8× 至 24.5×</b>——受 AI 开支断档风险影响呈显著向下收敛偏态。</p>
+    </div>
+    <div class="card rv r" style="padding:22px 24px">
+      <h4 class="cy">美国实际房价同比增速 (% Real YoY)</h4>
+      <div class="chart-host" data-chart="boeRealHpi" style="width:780px;height:440px;margin-top:8px"></div>
+      <p style="font-size:16px;color:var(--mute);margin-top:8px">经历 16 个月负增长后，基准情景预计 <b>2027 下半年实际同比转正</b>，2028 年随按揭解冻加速。</p>
+    </div>
+  </div>
+  <div class="src"><span><b>测算方法：</b>基于四大轮动情景矩特征校准的非对称置信带（历史数据源自 FRED / BEA / S&amp;P DJI）。</span><span>阴影带：50% / 70% / 90% 置信区间</span></div>
+  <aside class="notes">[41:00-42:45] Highlight the dual asymmetry: the S&P/Case-Shiller ratio fan is skewed downward (mean reversion), while Real Home Price YoY inflects back into positive territory around H2-2027.</aside>
+  <aside class="notes-zh">[41:00-42:45] 用两张扇形预测图直观展示未来三年的不对称赔率：左图是标普/房价比值，在22.04倍的高位上，向上突破的空间（24.5倍）已非常狭窄，而向均值回归的尾部（14.8倍）极为宽阔；右图是美国实际房价同比增速，经历了2025–2026年长达一年半的负值阴跌筑底后，基准路径将于2027下半年重新翻红，2028年随着按揭破6.25%迎来真正的成交与价格修复。</aside>
+</section>
+
+<!-- ============ 28 · STRESS HEATMAP & TACTICAL POSITIONING ============ -->
+<section class="slide" data-t="up" data-section="四 · 轮动剧本" data-title="全情景压力测试与七大资产配置">
+  <div class="rv kicker">全天候配置与压力测试 <span class="tag-r">未来 12–24 个月四大情景收益与确信度</span></div>
+  <h2 class="rv">股房七大细分资产压力测试：<em>超配算力/核心 REITs 与机构 MBS，择时左侧建筑商</em></h2>
+  <p class="rv sub">各细分资产在四大情景下的方向性回报估算及当前（2026年12月）战术确信度评级（1–5分）。</p>
+  <table class="hm rv">
+    <thead>
+      <tr>
+        <th style="width:21%">股房细分资产</th>
+        <th style="width:14%">温和收敛 (45%)</th>
+        <th style="width:14%">AI续牛 (22%)</th>
+        <th style="width:14%">AI断档交棒 (18%)</th>
+        <th style="width:14%">能源滞胀 (15%)</th>
+        <th style="width:23%">当前战术评级 &amp; 确信度</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>标普 500 指数 (宽基)</td><td class="c-p">+4% 至 +8%</td><td class="c-pp">+16% 至 +24%</td><td class="c-m">−18% 至 −25%</td><td class="c-m">−8% 至 −15%</td><td><div class="pill" data-v="3" data-c="n"></div> <b class="gd" style="margin-left:8px;font-size:15px">中性 · 减持高PE</b></td></tr>
+      <tr><td>AI 数据中心 / 基建 REITs</td><td class="c-pp">+10% 至 +15%</td><td class="c-pp">+18% 至 +26%</td><td class="c-m">−10% 至 −16%</td><td class="c-0">−2% 至 +4%</td><td><div class="pill" data-v="5" data-c="u"></div> <b class="up" style="margin-left:8px;font-size:15px">超配 · 跨界桥梁</b></td></tr>
+      <tr><td>核心公募 REITs (VNQ 工业/医疗)</td><td class="c-pp">+10% 至 +14%</td><td class="c-p">+5% 至 +9%</td><td class="c-pp">+12% 至 +18%</td><td class="c-0">−3% 至 +3%</td><td><div class="pill" data-v="4" data-c="u"></div> <b class="up" style="margin-left:8px;font-size:15px">超配 · 估值重估</b></td></tr>
+      <tr><td>住宅建筑商股票 (XHB / ITB)</td><td class="c-p">+8% 至 +14%</td><td class="c-0">−2% 至 +5%</td><td class="c-pp">+18% 至 +28%</td><td class="c-m">−12% 至 −18%</td><td><div class="pill" data-v="3" data-c="n"></div> <b class="gd" style="margin-left:8px;font-size:15px">右侧加仓 (盯6.5%)</b></td></tr>
+      <tr><td>实体住宅地产 (直投 / 独栋)</td><td class="c-p">+3% 至 +6%</td><td class="c-0">0% 至 +3%</td><td class="c-pp">+8% 至 +13%</td><td class="c-0">名义+2% / 实际−2%</td><td><div class="pill" data-v="3" data-c="n"></div> <b class="gd" style="margin-left:8px;font-size:15px">精选低库存区域</b></td></tr>
+      <tr><td>机构 MBS / 5Y–10Y 美债</td><td class="c-p">+6% 至 +9%</td><td class="c-0">+2% 至 +4%</td><td class="c-pp">+14% 至 +20%</td><td class="c-m">−4% 至 −8%</td><td><div class="pill" data-v="4" data-c="u"></div> <b class="up" style="margin-left:8px;font-size:15px">超配 · 高息+凸性</b></td></tr>
+      <tr><td>传统 B/C 级写字楼 CRE</td><td class="c-m">−8% 至 −15%</td><td class="c-m">−10% 至 −18%</td><td class="c-mm">−15% 至 −25%</td><td class="c-mm">−15% 至 −28%</td><td><div class="pill" data-v="1" data-c="d"></div> <b class="dn" style="margin-left:8px;font-size:15px">坚决规避</b></td></tr>
+    </tbody>
+  </table>
+  <div class="src"><span><b>说明：</b>基于久期、FFO倍数、按揭利差与盈利敏感度估算的12–24个月情景回报区间（仅作框架研究，非具体买卖建议）。</span><span>绿色 = 跨情景正凸性贡献</span></div>
+  <aside class="notes">[42:45-44:45] Walk through the 7-asset stress test heatmap: overweight Data Center REITs and Core REITs (VNQ) as well as Agency MBS (high carry + recession convexity), stage Homebuilders (XHB) on rate breaks below 6.5%, and avoid legacy Office CRE.</aside>
+  <aside class="notes-zh">[42:45-44:45] 把前瞻情景翻译成七大细分资产的战术配置表：目前综合全情景夏普比率最高的是两类资产——（1）核心公募REITs（尤其是工业、医疗与算力数据中心，既吃AI基建又受降息保护）；（2）机构MBS与5–10年美债（当前享有高票息，一旦发生AI断档情景立刻提供+14%至+20%的防灾凸性）。至于住宅建筑商（XHB），它在“AI断档交棒”情景里弹性最高（+18%至+28%），适合以6.5%按揭利率作为右侧加仓信号；传统老旧写字楼则在所有情景下都建议回避。</aside>
+</section>
+
+<!-- ============ 29 · SIGNPOSTS & CATALYST CALENDAR ============ -->
+<section class="slide" data-t="flip" data-section="四 · 轮动剧本" data-title="可证伪路标与催化日历">
+  <div class="rv kicker">交易触发与跟踪系统 <span class="tag-r">什么定量信号确认轮动正式开启？</span></div>
+  <h2 class="rv">五大可证伪轮动路标 &amp; <em>未来 12 个月关键催化日历</em></h2>
+  <div class="sp">
+    <div>
+      <div class="trig rv l"><div class="ic" style="background:rgba(61,220,151,.15);color:var(--green)">01</div><div><b>30Y 房贷利率连续 4 周跌破 6.25%</b><span>→ 金手铐批量解锁；立即将住宅建筑商 (XHB) 与家居建材股调至最高超配</span></div></div>
+      <div class="trig rv l"><div class="ic" style="background:rgba(79,209,255,.15);color:var(--cyan)">02</div><div><b>二手房库存月数升破 6.0 个月 (目前 5.1 月)</b><span>→ 买方市场回归、成交放量前兆；实操层实体购房谈价权大幅增强</span></div></div>
+      <div class="trig rv l"><div class="ic" style="background:rgba(155,140,255,.16);color:var(--violet)">03</div><div><b>五大云巨头中任两家下调 2027 AI Capex 指引</b><span>→ “2000式交棒情景 (18%)”触发器；减持科技权重，切入美债久期与 REITs</span></div></div>
+      <div class="trig rv l"><div class="ic" style="background:rgba(245,196,81,.15);color:var(--gold)">04</div><div><b>沃什 SOMA 工作组放缓 MBS 减持或利差 &lt; 180bp</b><span>→ 按揭融资摩擦消除；房贷利率可望在不依赖剧烈降息下独立回落 40bp</span></div></div>
+      <div class="trig rv l"><div class="ic" style="background:rgba(255,92,108,.16);color:var(--red)">05</div><div><b>10Y 美债突破 5.35% 且核心 PCE 滞留 &gt;3.2%</b><span>→ 滞胀警报；清仓高PE成长股与建筑商，重仓黄金 ($3,567+)、能源与 TIPS</span></div></div>
+    </div>
+    <div class="cal">
+      <div class="ev rv r"><div class="dt">2026年12月8–9日</div><div class="what">FOMC 议息会议 + 沃什最新 SEP 点阵图</div><div class="so">关注加息至 4.00–4.25% 后对 2027 年 r* 与 SOMA 缩久期的定调</div></div>
+      <div class="ev rv r"><div class="dt">2027年1月下旬</div><div class="what">Big-5 云巨头 Q4 财报与 2027 Capex 指引</div><div class="so">检验每季 $230B+ AI 开支能否延续，直接决定标普 7,401 点估值锚</div></div>
+      <div class="ev rv r"><div class="dt">2027年2–3月</div><div class="what">春招旺季前房贷利率与建筑商订单预览</div><div class="so">观察 30Y 房贷能否脱离 7%+ 区间、XHB 订单取消率与买断补贴力度</div></div>
+      <div class="ev rv r"><div class="dt">2027年Q2</div><div class="what">BLS 房租 OER 滞后下行与油价基数回落</div><div class="so">核心通胀能否降至 2.7% 以下，决定下半年降息窗口是否打开</div></div>
+      <div class="ev rv r"><div class="dt">2027年Q3–Q4</div><div class="what">实际房价同比 (Real HPI) 预期筑底转正窗口</div><div class="so">经历 ~24 个月时间消化后，实体成交量有望重回 4.3–4.6M 轨道</div></div>
+      <div class="ev rv r"><div class="dt">2028年全年</div><div class="what">第120届国会大选周期与地产补库共振</div><div class="so">若房贷稳定在 5.8–6.2%，被压抑 5 年的千禧一代刚需释放接力</div></div>
+    </div>
+  </div>
+  <aside class="notes">[44:45-46:30] Walk through the 5 falsifiable rotation triggers (starting with 30Y mortgage <6.25% and hyperscaler capex guidance) and the 12-month catalyst calendar.</aside>
+  <aside class="notes-zh">[44:45-46:30] 在机构投研中，我们不靠拍脑袋预测拐点，而是盯住五个事前锁定的定量路标：第一，30年房贷跌破6.25%是解锁存量交易的总开关；第二，库存月数若从5.1升破6.0，买方议价权显著回归；第三，紧盯明年1月下旬云巨头是否下调AI资本开支指引；第四，沃什是否放缓MBS缩表从而压低按揭利差；第五，10年美债突破5.35%则是止损所有长久期风险资产、转入防滞胀模式的红线。</aside>
+</section>
+
+<!-- ============ 30 · CONCLUSION & SEQUENCING ============ -->
+<section class="slide" data-t="iris" data-section="收官" data-title="五大核心结论与配置顺序">
+  <div class="rv kicker">收官战略总结 <span class="tag-r">带入 2027–2029 轮动周期的执行序列</span></div>
+  <h2 class="rv">带入 2027–2029 轮动周期的<em>五大结论与三步配置顺序</em></h2>
+  <div class="tk">
+    <div class="tk-i rv l"><div class="n">01</div><div><h4>敬畏“股领房随”的流动性时差，但警惕 22.04× 极值后的赔率倾斜</h4><p>股市反映未来6个月流动性，房市反映融资成本与收入比。在22倍的历史极值处，未来3年多资产分散与均值回归胜率站向地产链。</p></div></div>
+    <div class="tk-i rv l"><div class="n">02</div><div><h4>“实际房价16个月阴跌 + 71.9%净值垫”排除了 2008 式崩溃</h4><p>65.6% 的低息锁定决定了本轮只能通过“时间 + 温和通胀”出清，名义暴跌不具备信贷触发条件。</p></div></div>
+    <div class="tk-i rv l"><div class="n">03</div><div><h4>AI 与利率共同决定了“接力棒”交接的速度而非方向</h4><p>若 AI 高生产率推高 r*，轮动将是缓慢收敛 (45%)；若 AI Capex 放缓逼出降息，将迅速复刻 2000 年式房市接棒 (18%)。</p></div></div>
+    <div class="tk-i rv l"><div class="n">04</div><div><h4>拒绝买平均数：紧扣算力 CRE 与低库存都市圈，远离高税险过剩带与老写字楼</h4><p>数据中心/工业/医疗 REITs 与东北部低库存城市具备独立阿尔法；传统写字楼出清尚未结束。</p></div></div>
+  </div>
+  <div class="seq-strip rv">
+    <div class="seq-box"><div class="st">STAGE 01 · 当下 (2026Q4–27Q1)</div><div class="sb gd">公募 REITs 与机构 MBS</div><div class="sd">高股息/票息保护，受益估值修复与 AI 算力基建，领先实体 9–18 月。</div></div>
+    <div class="arrow" style="font-size:24px">→</div>
+    <div class="seq-box"><div class="st">STAGE 02 · 利率破6.5% (2027H1–H2)</div><div class="sb cy">住宅建筑商与家居链</div><div class="sd">30Y 房贷向 6.25% 回落时，XHB/ITB 享受“新房替代+销量恢复”双击。</div></div>
+    <div class="arrow" style="font-size:24px">→</div>
+    <div class="seq-box"><div class="st">STAGE 03 · 解冻后 (2027末–2028+)</div><div class="sb up">实体住宅与优质直投</div><div class="sd">库存突破 5.5–6.0 月、月供缺口收窄时，切入低LTV/高净租金实体房产。</div></div>
+  </div>
+  <div class="src"><span><b>主要数据源：</b>FRED (`SP500`, `CSUSHPINSA`, `DGS10`, `MORTGAGE30US`)、NAR、FHFA、美联储 Z.1、BEA、BLS、NAREIT、Yale Budget Lab。</span><span>仅作机构宏观投研框架演示 · 非投资建议</span></div>
+  <aside class="notes">[46:30-50:00] Close with the four strategic rules and the explicit 3-stage public-to-private execution sequence: Stage 1 Public REITs & Agency MBS -> Stage 2 Homebuilders as mortgage breaks 6.5% -> Stage 3 Direct Residential in late-2027/2028.</aside>
+  <aside class="notes-zh">[46:30-50:00] 最后用三步可执行顺序收尾：记住跨资产轮动千万不要一把梭哈实体房——第一步（当下）：配置兼具股息、通胀对冲与AI基建属性的公募REITs及高票息机构MBS；第二步（2027年房贷跌破6.5%右侧信号出现时）：加仓住宅建筑商与地产后周期产业链；第三步（2027年底至2028年实体成交解冻、议价窗口打开后）：再精选低库存、正现金流的实体优质房产。感谢各位聆听，欢迎进入Q&amp;A交流！</aside>
+</section>
+
+</div>
+
+<div id="hud">
+  <span class="sec" id="hudSec"></span>
+  <span class="clk" id="hudClk">00:00</span>
+  <span id="hudNum"></span>
+  <button id="btnNotes" title="开关提词器 (N)">讲稿</button>
+  <button id="btnLang" title="切换讲稿语言 (Z)">中文·EN</button>
+  <button id="btnLaser" title="激光笔 (L)">激光笔</button>
+</div>
+<div id="help">← → / 空格 翻页 · O 全景缩略图 · N 演讲稿 · Z 切换中文/双语 · P 双屏提词窗口 · L 激光笔 · F 全屏 · T 重置计时</div>
+<div id="notes">
+  <div class="nhdr">
+    <h5>演讲提词器 · <span id="notesSlideTitle"></span></h5>
+    <button class="lang-btn" id="notesLangToggle">模式：仅中文讲稿 [Z]</button>
+  </div>
+  <div id="notesBody"></div>
+</div>
+<div id="overview"></div>
+<script src="deck.js"></script>
+</body>
+</html>
